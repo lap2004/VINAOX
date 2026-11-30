@@ -137,6 +137,20 @@ export const MainLayout: React.FC = () => {
                 }) + COMPANY_INFO.contacts.phoneDisplay}
               </span>
             </a>
+
+            {COMPANY_INFO.contacts.secondaryPhoneDisplay && (
+              <a href={`tel:${COMPANY_INFO.contacts.secondaryHotline}`} className="floating-menu-item">
+                <Phone size={16} aria-hidden="true" />
+                <span>
+                  {pickLocale(language, {
+                    vi: 'Chị Thảo: ',
+                    en: 'Ms. Thao: ',
+                    ko: 'Thu Thao: ',
+                    'zh-CN': 'Thu Thao: ',
+                  }) + COMPANY_INFO.contacts.secondaryPhoneDisplay}
+                </span>
+              </a>
+            )}
           </div>
         )}
 

@@ -593,6 +593,7 @@ function validateCompanySettings(input) {
   const address_vi = typeof raw.address_vi === "string" && raw.address_vi.trim() ? raw.address_vi.trim() : "Khu ph\u1ED1 5, X\xE3 V\u0129nh B\xECnh, T\u1EC9nh \u0110\u1ED3ng Th\xE1p, Vi\u1EC7t Nam";
   const address_en = typeof raw.address_en === "string" && raw.address_en.trim() ? raw.address_en.trim() : "Quarter 5, Vinh Binh Commune, Dong Thap Province, Vietnam";
   const hotline = typeof raw.hotline === "string" && raw.hotline.trim() ? raw.hotline.trim() : "(+84) 984 815 016";
+  const secondary_hotline = typeof raw.secondary_hotline === "string" && raw.secondary_hotline.trim() ? raw.secondary_hotline.trim() : void 0;
   let email = "cuonghoang0710@gmail.com";
   if (raw.email !== void 0 && raw.email !== null) {
     const trimmedEmail = typeof raw.email === "string" ? raw.email.trim() : "";
@@ -659,6 +660,7 @@ function validateCompanySettings(input) {
       ...typeof raw.intro_ko === "string" && raw.intro_ko.trim() ? { intro_ko: raw.intro_ko.trim() } : {},
       ...typeof raw.intro_zh === "string" && raw.intro_zh.trim() ? { intro_zh: raw.intro_zh.trim() } : {},
       hotline,
+      ...secondary_hotline ? { secondary_hotline } : {},
       email,
       ...sales_email ? { sales_email } : {},
       website,

@@ -58,13 +58,26 @@ function buildOrganizationSchema(lang: Language): Record<string, unknown> {
       }),
       addressCountry: 'VN',
     },
-    contactPoint: {
-      '@type': 'ContactPoint',
-      telephone: COMPANY_INFO.contacts.hotline,
-      contactType: 'sales',
-      email: COMPANY_INFO.contacts.email,
-      availableLanguage: ['Vietnamese', 'English', 'Korean', 'Chinese'],
-    },
+    contactPoint: [
+      {
+        '@type': 'ContactPoint',
+        telephone: COMPANY_INFO.contacts.hotline,
+        contactType: 'sales',
+        email: COMPANY_INFO.contacts.email,
+        availableLanguage: ['Vietnamese', 'English', 'Korean', 'Chinese'],
+      },
+      ...(COMPANY_INFO.contacts.secondaryHotline || COMPANY_INFO.contacts.secondaryEmail
+        ? [
+            {
+              '@type': 'ContactPoint',
+              telephone: COMPANY_INFO.contacts.secondaryHotline || COMPANY_INFO.contacts.hotline,
+              contactType: 'sales',
+              email: COMPANY_INFO.contacts.secondaryEmail || COMPANY_INFO.contacts.email,
+              availableLanguage: ['Vietnamese', 'English', 'Korean', 'Chinese'],
+            },
+          ]
+        : []),
+    ],
   };
 }
 

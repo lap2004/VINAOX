@@ -65,6 +65,7 @@ export interface CompanyInfo {
     hotline: string;
     phoneDisplay: string;
     secondaryHotline: string;
+    secondaryPhoneDisplay: string;
     email: string;
     secondaryEmail: string;
     website: string;
@@ -90,6 +91,14 @@ export function sanitizeEnglishLegalName(raw?: string | null): string {
     .replace(/\s*\(Vinaxo Co\.,?\s*Ltd\.?\)\s*/gi, '')
     .trim();
   return cleaned || 'VINAXO COMPANY LIMITED';
+}
+
+export function normalizeTelHref(raw: string): string {
+  const cleaned = raw.replace(/[\s().-]/g, '');
+  if (/^0\d+$/.test(cleaned)) {
+    return `+84${cleaned.slice(1)}`;
+  }
+  return cleaned;
 }
 
 const BASE_COMPANY_INFO: CompanyInfo = {
@@ -156,9 +165,10 @@ const BASE_COMPANY_INFO: CompanyInfo = {
   contacts: {
     hotline: '+84984815016',
     phoneDisplay: '(+84) 984 815 016',
-    secondaryHotline: '+84 907 494 177',
+    secondaryHotline: '+84907494177',
+    secondaryPhoneDisplay: '(+84) 907 494 177',
     email: 'cuonghoang0710@gmail.com',
-    secondaryEmail: 'thaovinaxo@gmail.com',
+    secondaryEmail: 'thaovinaxo89@gmail.com',
     website: `${SITE_CONFIG.siteUrl}/`,
     websiteDisplay: 'www.vinaxo.net',
     whatsapp: 'https://wa.me/84984815016',
@@ -189,6 +199,9 @@ try {
 const rawCmsCompany = Object.values(companyCmsModules)[0] as any;
 const cmsComp = rawCmsCompany?.default || rawCmsCompany || {};
 
+const rawPrimaryHotline = (typeof cmsComp.hotline === 'string' && cmsComp.hotline.trim()) || BASE_COMPANY_INFO.contacts.phoneDisplay;
+const rawSecondaryHotline = (typeof cmsComp.secondary_hotline === 'string' && cmsComp.secondary_hotline.trim()) || BASE_COMPANY_INFO.contacts.secondaryPhoneDisplay;
+
 export const COMPANY_INFO: CompanyInfo = {
   ...BASE_COMPANY_INFO,
   legalNameVi: (typeof cmsComp.company_name_vi === 'string' && cmsComp.company_name_vi.trim()) || BASE_COMPANY_INFO.legalNameVi,
@@ -209,8 +222,10 @@ export const COMPANY_INFO: CompanyInfo = {
   },
   contacts: {
     ...BASE_COMPANY_INFO.contacts,
-    hotline: cmsComp.hotline || BASE_COMPANY_INFO.contacts.hotline,
-    phoneDisplay: cmsComp.hotline || BASE_COMPANY_INFO.contacts.phoneDisplay,
+    hotline: normalizeTelHref(rawPrimaryHotline),
+    phoneDisplay: rawPrimaryHotline,
+    secondaryHotline: normalizeTelHref(rawSecondaryHotline),
+    secondaryPhoneDisplay: rawSecondaryHotline,
     email: cmsComp.email || BASE_COMPANY_INFO.contacts.email,
     secondaryEmail: cmsComp.sales_email || BASE_COMPANY_INFO.contacts.secondaryEmail,
     website: normalizeExternalWebsiteUrl(cmsComp.website || BASE_COMPANY_INFO.contacts.website),

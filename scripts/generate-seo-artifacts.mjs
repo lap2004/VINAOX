@@ -236,13 +236,33 @@ function syncBaseHtmlCompanyJsonLd(rawHtml, company) {
           node.address.streetAddress = company.address_vi;
         }
         if (node.contactPoint) {
-          if (company.hotline) {
-            node.contactPoint.telephone = String(company.hotline).replace(/[\s()]/g, '');
+          const basePoint = Array.isArray(node.contactPoint) ? node.contactPoint[0] : node.contactPoint;
+          const normalizeTel = (raw) => {
+            const stripped = String(raw || '').replace(/[\s().-]/g, '');
+            return /^0\d+$/.test(stripped) ? `+84${stripped.slice(1)}` : stripped;
+          };
+          const primaryPoint = {
+            '@type': 'ContactPoint',
+            ...(basePoint || {}),
+            telephone: company.hotline ? normalizeTel(company.hotline) : basePoint?.telephone,
+            contactType: 'sales',
+            email: company.email || basePoint?.email,
+            availableLanguage: ['Vietnamese', 'English', 'Korean', 'Chinese'],
+          };
+          if (company.secondary_hotline || company.sales_email) {
+            const secondaryPoint = {
+              '@type': 'ContactPoint',
+              telephone: company.secondary_hotline
+                ? normalizeTel(company.secondary_hotline)
+                : primaryPoint.telephone,
+              contactType: 'sales',
+              email: company.sales_email || primaryPoint.email,
+              availableLanguage: ['Vietnamese', 'English', 'Korean', 'Chinese'],
+            };
+            node.contactPoint = [primaryPoint, secondaryPoint];
+          } else {
+            node.contactPoint = primaryPoint;
           }
-          if (company.email) {
-            node.contactPoint.email = company.email;
-          }
-          node.contactPoint.availableLanguage = ['Vietnamese', 'English', 'Korean', 'Chinese'];
         }
       }
     }

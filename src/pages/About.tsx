@@ -1,6 +1,6 @@
 import React, { useMemo, useState } from 'react';
 import { Link, useOutletContext } from 'react-router-dom';
-import { ArrowRight, CheckCircle2, Download, Expand, MapPin } from 'lucide-react';
+import { ArrowRight, CheckCircle2, Download, Expand, Mail, MapPin, Phone } from 'lucide-react';
 import { useLanguage } from '../i18n/LanguageContext';
 import { COMPANY_INFO } from '../data/company';
 import { BROCHURE_DOCUMENT, resolveBrochureDocumentForLang } from '../data/brochureData';
@@ -536,6 +536,20 @@ export const About: React.FC = () => {
                 <span className="badge badge-gold" style={{ fontSize: '0.72rem' }}>
                   {t('leadership.thao.stamp')}
                 </span>
+              </div>
+              <div style={{ marginTop: '14px', paddingTop: '12px', borderTop: '1px dashed var(--soft-border)', display: 'flex', flexDirection: 'column', gap: '6px', alignItems: 'center', fontSize: '0.82rem' }}>
+                {COMPANY_INFO.contacts.secondaryPhoneDisplay && (
+                  <a href={`tel:${COMPANY_INFO.contacts.secondaryHotline}`} style={{ display: 'inline-flex', alignItems: 'center', gap: '6px', color: 'var(--dark-chocolate)', fontWeight: 600, textDecoration: 'none' }}>
+                    <Phone size={13} style={{ color: 'var(--vinaxo-red)', flexShrink: 0 }} aria-hidden="true" />
+                    <span>{COMPANY_INFO.contacts.secondaryPhoneDisplay}</span>
+                  </a>
+                )}
+                {COMPANY_INFO.contacts.secondaryEmail && (
+                  <a href={`mailto:${COMPANY_INFO.contacts.secondaryEmail}`} style={{ display: 'inline-flex', alignItems: 'center', gap: '6px', color: 'var(--dark-chocolate)', fontWeight: 600, textDecoration: 'none', wordBreak: 'break-word' }}>
+                    <Mail size={13} style={{ color: 'var(--vinaxo-red)', flexShrink: 0 }} aria-hidden="true" />
+                    <span>{COMPANY_INFO.contacts.secondaryEmail}</span>
+                  </a>
+                )}
               </div>
             </div>
 

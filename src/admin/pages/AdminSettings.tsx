@@ -33,6 +33,7 @@ interface CompanySettings {
   longitude?: number | string;
   google_place_id?: string;
   hotline: string;
+  secondary_hotline?: string;
   email: string;
   sales_email?: string;
   intro_vi?: string;
@@ -81,8 +82,9 @@ export const AdminSettings: React.FC = () => {
     longitude: 106.516139,
     google_place_id: '',
     hotline: '(+84) 984 815 016',
+    secondary_hotline: '(+84) 907 494 177',
     email: 'cuonghoang0710@gmail.com',
-    sales_email: '',
+    sales_email: 'thaovinaxo89@gmail.com',
     intro_vi: '',
     intro_en: '',
     intro_ko: '',
@@ -383,6 +385,19 @@ export const AdminSettings: React.FC = () => {
                 required
                 value={companyData.hotline}
                 onChange={(e) => setCompanyData({ ...companyData, hotline: e.target.value })}
+                style={{ width: '100%', padding: '9px 12px', borderRadius: '6px', border: '1px solid #EADCCE', fontSize: '0.88rem', boxSizing: 'border-box' }}
+              />
+            </div>
+
+            <div>
+              <label style={{ display: 'block', fontSize: '0.82rem', fontWeight: 700, color: '#3A251B', marginBottom: '6px' }}>
+                Hotline 2 / SĐT Chị Thảo (tùy chọn)
+              </label>
+              <input
+                type="text"
+                value={companyData.secondary_hotline || ''}
+                onChange={(e) => setCompanyData({ ...companyData, secondary_hotline: e.target.value })}
+                placeholder="(+84) 907 494 177"
                 style={{ width: '100%', padding: '9px 12px', borderRadius: '6px', border: '1px solid #EADCCE', fontSize: '0.88rem', boxSizing: 'border-box' }}
               />
             </div>

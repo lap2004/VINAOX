@@ -238,11 +238,31 @@ export const PressMedia: React.FC = () => {
               </p>
               <p style={{ fontSize: '0.875rem', color: 'var(--color-body)', marginBottom: '8px' }}>
                 <strong>{t('newsPage.mediaCard.emailLabel')} </strong>
-                <span>{COMPANY_INFO.contacts.email}</span>
+                <a href={`mailto:${COMPANY_INFO.contacts.email}`} style={{ color: 'inherit', fontWeight: 600, textDecoration: 'none' }}>
+                  {COMPANY_INFO.contacts.email}
+                </a>
+                {COMPANY_INFO.contacts.secondaryEmail && (
+                  <>
+                    {' · '}
+                    <a href={`mailto:${COMPANY_INFO.contacts.secondaryEmail}`} style={{ color: 'inherit', fontWeight: 600, textDecoration: 'none' }}>
+                      {COMPANY_INFO.contacts.secondaryEmail}
+                    </a>
+                  </>
+                )}
               </p>
               <p style={{ fontSize: '0.875rem', color: 'var(--color-body)', marginBottom: '8px' }}>
                 <strong>{t('newsPage.mediaCard.hotlineLabel')} </strong>
-                <span>{COMPANY_INFO.contacts.phoneDisplay}</span>
+                <a href={`tel:${COMPANY_INFO.contacts.hotline}`} style={{ color: 'inherit', fontWeight: 600, textDecoration: 'none' }}>
+                  {COMPANY_INFO.contacts.phoneDisplay}
+                </a>
+                {COMPANY_INFO.contacts.secondaryPhoneDisplay && (
+                  <>
+                    {' · '}
+                    <a href={`tel:${COMPANY_INFO.contacts.secondaryHotline}`} style={{ color: 'inherit', fontWeight: 600, textDecoration: 'none' }}>
+                      {COMPANY_INFO.contacts.secondaryPhoneDisplay}
+                    </a>
+                  </>
+                )}
               </p>
               <p style={{ fontSize: '0.8125rem', color: 'var(--muted-text)', marginTop: '12px', lineHeight: 1.5 }}>
                 {t('newsPage.mediaCard.copyrightNote')}

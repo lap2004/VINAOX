@@ -347,20 +347,54 @@ export const Contact: React.FC = () => {
                     <div className="contact-direct-item">
                       <Phone size={16} className="contact-line-icon" aria-hidden="true" />
                       <div className="contact-direct-body">
-                        <span className="contact-direct-label">{pick({ vi: 'Hotline B2B:', en: 'B2B Hotline:', ko: 'B2B 핫라인:', zh: 'B2B 商务专线：' })}</span>{' '}
-                        <a href={`tel:${COMPANY_INFO.contacts.hotline}`} className="contact-link-emphasis">
-                          {COMPANY_INFO.contacts.phoneDisplay}
-                        </a>
+                        <span className="contact-direct-label">{pick({ vi: 'Hotline B2B:', en: 'B2B Hotline:', ko: 'B2B 핫라인:', zh: 'B2B 商务专线：' })}</span>
+                        <div className="contact-direct-stack">
+                          <div>
+                            <a href={`tel:${COMPANY_INFO.contacts.hotline}`} className="contact-link-emphasis">
+                              {COMPANY_INFO.contacts.phoneDisplay}
+                            </a>{' '}
+                            <span className="contact-person-tag">
+                              ({pick({ vi: 'Anh Mạnh Cường', en: 'Mr. Manh Cuong', ko: 'Manh Cuong 이사', zh: 'Manh Cuong 先生' })})
+                            </span>
+                          </div>
+                          {COMPANY_INFO.contacts.secondaryPhoneDisplay && (
+                            <div>
+                              <a href={`tel:${COMPANY_INFO.contacts.secondaryHotline}`} className="contact-link-emphasis">
+                                {COMPANY_INFO.contacts.secondaryPhoneDisplay}
+                              </a>{' '}
+                              <span className="contact-person-tag">
+                                ({pick({ vi: 'Chị Thu Thảo', en: 'Ms. Thu Thao', ko: 'Thu Thao 부사장', zh: 'Thu Thao 女士' })})
+                              </span>
+                            </div>
+                          )}
+                        </div>
                       </div>
                     </div>
 
                     <div className="contact-direct-item">
                       <Mail size={16} className="contact-line-icon" aria-hidden="true" />
                       <div className="contact-direct-body">
-                        <span className="contact-direct-label">{pick({ vi: 'Email chính thức:', en: 'Official Email:', ko: '공식 이메일:', zh: '官方邮箱：' })}</span>{' '}
-                        <a href={`mailto:${COMPANY_INFO.contacts.email}`} className="contact-link-emphasis">
-                          {COMPANY_INFO.contacts.email}
-                        </a>
+                        <span className="contact-direct-label">{pick({ vi: 'Email chính thức:', en: 'Official Email:', ko: '공식 이메일:', zh: '官方邮箱：' })}</span>
+                        <div className="contact-direct-stack">
+                          <div>
+                            <a href={`mailto:${COMPANY_INFO.contacts.email}`} className="contact-link-emphasis">
+                              {COMPANY_INFO.contacts.email}
+                            </a>{' '}
+                            <span className="contact-person-tag">
+                              ({pick({ vi: 'Anh Mạnh Cường', en: 'Mr. Manh Cuong', ko: 'Manh Cuong 이사', zh: 'Manh Cuong 先生' })})
+                            </span>
+                          </div>
+                          {COMPANY_INFO.contacts.secondaryEmail && (
+                            <div>
+                              <a href={`mailto:${COMPANY_INFO.contacts.secondaryEmail}`} className="contact-link-emphasis">
+                                {COMPANY_INFO.contacts.secondaryEmail}
+                              </a>{' '}
+                              <span className="contact-person-tag">
+                                ({pick({ vi: 'Chị Thu Thảo', en: 'Ms. Thu Thao', ko: 'Thu Thao 부사장', zh: 'Thu Thao 女士' })})
+                              </span>
+                            </div>
+                          )}
+                        </div>
                       </div>
                     </div>
 

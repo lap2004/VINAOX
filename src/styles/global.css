@@ -2794,6 +2794,20 @@ h1, h2, h3, h4, h5, h6 {
   word-break: break-word;
 }
 
+.contact-direct-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-top: 2px;
+  min-width: 0;
+}
+
+.contact-person-tag {
+  font-size: 0.84em;
+  font-weight: 500;
+  color: var(--vinaxo-muted);
+}
+
 .contact-direct-label {
   font-weight: 600;
   color: var(--vinaxo-muted);
@@ -3426,6 +3440,13 @@ h1, h2, h3, h4, h5, h6 {
   flex-direction: column;
   gap: 14px;
   width: 100%;
+  min-width: 0;
+}
+
+.footer-contact-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
   min-width: 0;
 }
 

@@ -268,16 +268,30 @@ export const Footer: React.FC<FooterProps> = () => {
 
               <div className="footer-contact-item">
                 <Phone size={17} className="footer-contact-icon" aria-hidden="true" />
-                <a href={`tel:${COMPANY_INFO.contacts.hotline}`} className="footer-contact-link">
-                  {COMPANY_INFO.contacts.phoneDisplay}
-                </a>
+                <div className="footer-contact-stack">
+                  <a href={`tel:${COMPANY_INFO.contacts.hotline}`} className="footer-contact-link">
+                    {COMPANY_INFO.contacts.phoneDisplay}
+                  </a>
+                  {COMPANY_INFO.contacts.secondaryPhoneDisplay && (
+                    <a href={`tel:${COMPANY_INFO.contacts.secondaryHotline}`} className="footer-contact-link">
+                      {COMPANY_INFO.contacts.secondaryPhoneDisplay}
+                    </a>
+                  )}
+                </div>
               </div>
 
               <div className="footer-contact-item">
                 <Mail size={17} className="footer-contact-icon" aria-hidden="true" />
-                <a href={`mailto:${COMPANY_INFO.contacts.email}`} className="footer-contact-link">
-                  {COMPANY_INFO.contacts.email}
-                </a>
+                <div className="footer-contact-stack">
+                  <a href={`mailto:${COMPANY_INFO.contacts.email}`} className="footer-contact-link">
+                    {COMPANY_INFO.contacts.email}
+                  </a>
+                  {COMPANY_INFO.contacts.secondaryEmail && (
+                    <a href={`mailto:${COMPANY_INFO.contacts.secondaryEmail}`} className="footer-contact-link">
+                      {COMPANY_INFO.contacts.secondaryEmail}
+                    </a>
+                  )}
+                </div>
               </div>
 
               <div className="footer-contact-item">

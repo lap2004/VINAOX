@@ -20,6 +20,7 @@ export interface CompanySettings {
   intro_ko?: string;
   intro_zh?: string;
   hotline: string;
+  secondary_hotline?: string;
   email: string;
   sales_email?: string;
   website: string;
@@ -76,6 +77,9 @@ export function validateCompanySettings(input: unknown): { valid: boolean; error
     ? raw.address_en.trim()
     : 'Quarter 5, Vinh Binh Commune, Dong Thap Province, Vietnam';
   const hotline = typeof raw.hotline === 'string' && raw.hotline.trim() ? raw.hotline.trim() : '(+84) 984 815 016';
+  const secondary_hotline = typeof raw.secondary_hotline === 'string' && raw.secondary_hotline.trim()
+    ? raw.secondary_hotline.trim()
+    : undefined;
 
   let email = 'cuonghoang0710@gmail.com';
   if (raw.email !== undefined && raw.email !== null) {
@@ -157,6 +161,7 @@ export function validateCompanySettings(input: unknown): { valid: boolean; error
       ...(typeof raw.intro_ko === 'string' && raw.intro_ko.trim() ? { intro_ko: raw.intro_ko.trim() } : {}),
       ...(typeof raw.intro_zh === 'string' && raw.intro_zh.trim() ? { intro_zh: raw.intro_zh.trim() } : {}),
       hotline,
+      ...(secondary_hotline ? { secondary_hotline } : {}),
       email,
       ...(sales_email ? { sales_email } : {}),
       website,
