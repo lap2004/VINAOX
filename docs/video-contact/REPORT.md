@@ -19,6 +19,7 @@
 - PASS Admin browser: login, list, add/delete, save/publish, reload, QR editor. See `admin-browser-results.json`.
 - PASS existing Admin security/integration suite: 23/23.
 - PASS Zalo original QR decoded independently with OpenCV and ZXing: `http://zaloapp.com/qr/p/wx4tz2gh63v5`, redirects to HTTPS with HTTP 200. Visible contact name matches the supplied source image.
+- PASS Zalo decoded again from the actual 390px mobile browser rendering (`zalo-rendered-mobile.png`). SHA-256 checks confirm both published QR image files are identical to the supplied originals.
 - NOT VERIFIED WhatsApp scan: both decoders fail; ZXing reports checksum errors. Image remains unmodified and visible, with no guessed direct QR link. The user confirmed there is no replacement source image.
 - YouTube titles were read from the original YouTube oEmbed metadata. Privacy iframe URL, start parameter and fallback tested; actual external YouTube playback remains subject to network/provider access and must be confirmed on production.
 - CMS API tests use an isolated mock repository, not production mutations. Existing CMS saves directly to the configured Git branch and publish records trigger the existing deployment process; this behavior is preserved.
