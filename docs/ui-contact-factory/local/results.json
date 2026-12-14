@@ -1,0 +1,3259 @@
+{
+  "base": "http://127.0.0.1:4174",
+  "passed": 752,
+  "total": 752,
+  "results": [
+    {
+      "test": "375/vi factory image covers entire frame",
+      "pass": true
+    },
+    {
+      "test": "375/vi factory height balanced",
+      "pass": true
+    },
+    {
+      "test": "375/vi no page overflow",
+      "pass": true
+    },
+    {
+      "test": "375/vi exactly four menu items",
+      "pass": true
+    },
+    {
+      "test": "375/vi grouped channel labels",
+      "pass": true
+    },
+    {
+      "test": "375/vi consistent row heights",
+      "pass": true
+    },
+    {
+      "test": "375/vi whatsapp compact dialog",
+      "pass": true
+    },
+    {
+      "test": "375/vi whatsapp brand icons have consistent dimensions",
+      "pass": true
+    },
+    {
+      "test": "375/vi whatsapp correct contact name",
+      "pass": true
+    },
+    {
+      "test": "375/vi whatsapp original direct channel preserved",
+      "pass": true
+    },
+    {
+      "test": "375/vi whatsapp no repeated links",
+      "pass": true
+    },
+    {
+      "test": "375/vi whatsapp square QR frame",
+      "pass": true
+    },
+    {
+      "test": "375/vi whatsapp closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "375/vi zalo compact dialog",
+      "pass": true
+    },
+    {
+      "test": "375/vi zalo brand icons have consistent dimensions",
+      "pass": true
+    },
+    {
+      "test": "375/vi zalo correct contact name",
+      "pass": true
+    },
+    {
+      "test": "375/vi zalo original direct channel preserved",
+      "pass": true
+    },
+    {
+      "test": "375/vi zalo no repeated links",
+      "pass": true
+    },
+    {
+      "test": "375/vi zalo verified QR link",
+      "pass": true
+    },
+    {
+      "test": "375/vi zalo square QR frame",
+      "pass": true
+    },
+    {
+      "test": "375/vi zalo closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "375/vi hotline compact dialog",
+      "pass": true
+    },
+    {
+      "test": "375/vi both click-to-call numbers",
+      "pass": true
+    },
+    {
+      "test": "375/vi hotline closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "375/vi same QR display size",
+      "pass": true
+    },
+    {
+      "test": "375/vi existing quotation form opens",
+      "pass": true
+    },
+    {
+      "test": "375/en factory image covers entire frame",
+      "pass": true
+    },
+    {
+      "test": "375/en factory height balanced",
+      "pass": true
+    },
+    {
+      "test": "375/en no page overflow",
+      "pass": true
+    },
+    {
+      "test": "375/en exactly four menu items",
+      "pass": true
+    },
+    {
+      "test": "375/en grouped channel labels",
+      "pass": true
+    },
+    {
+      "test": "375/en consistent row heights",
+      "pass": true
+    },
+    {
+      "test": "375/en whatsapp compact dialog",
+      "pass": true
+    },
+    {
+      "test": "375/en whatsapp brand icons have consistent dimensions",
+      "pass": true
+    },
+    {
+      "test": "375/en whatsapp correct contact name",
+      "pass": true
+    },
+    {
+      "test": "375/en whatsapp original direct channel preserved",
+      "pass": true
+    },
+    {
+      "test": "375/en whatsapp no repeated links",
+      "pass": true
+    },
+    {
+      "test": "375/en whatsapp square QR frame",
+      "pass": true
+    },
+    {
+      "test": "375/en whatsapp closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "375/en zalo compact dialog",
+      "pass": true
+    },
+    {
+      "test": "375/en zalo brand icons have consistent dimensions",
+      "pass": true
+    },
+    {
+      "test": "375/en zalo correct contact name",
+      "pass": true
+    },
+    {
+      "test": "375/en zalo original direct channel preserved",
+      "pass": true
+    },
+    {
+      "test": "375/en zalo no repeated links",
+      "pass": true
+    },
+    {
+      "test": "375/en zalo verified QR link",
+      "pass": true
+    },
+    {
+      "test": "375/en zalo square QR frame",
+      "pass": true
+    },
+    {
+      "test": "375/en zalo closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "375/en hotline compact dialog",
+      "pass": true
+    },
+    {
+      "test": "375/en both click-to-call numbers",
+      "pass": true
+    },
+    {
+      "test": "375/en hotline closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "375/en same QR display size",
+      "pass": true
+    },
+    {
+      "test": "375/en existing quotation form opens",
+      "pass": true
+    },
+    {
+      "test": "375/ko factory image covers entire frame",
+      "pass": true
+    },
+    {
+      "test": "375/ko factory height balanced",
+      "pass": true
+    },
+    {
+      "test": "375/ko no page overflow",
+      "pass": true
+    },
+    {
+      "test": "375/ko exactly four menu items",
+      "pass": true
+    },
+    {
+      "test": "375/ko grouped channel labels",
+      "pass": true
+    },
+    {
+      "test": "375/ko consistent row heights",
+      "pass": true
+    },
+    {
+      "test": "375/ko whatsapp compact dialog",
+      "pass": true
+    },
+    {
+      "test": "375/ko whatsapp brand icons have consistent dimensions",
+      "pass": true
+    },
+    {
+      "test": "375/ko whatsapp correct contact name",
+      "pass": true
+    },
+    {
+      "test": "375/ko whatsapp original direct channel preserved",
+      "pass": true
+    },
+    {
+      "test": "375/ko whatsapp no repeated links",
+      "pass": true
+    },
+    {
+      "test": "375/ko whatsapp square QR frame",
+      "pass": true
+    },
+    {
+      "test": "375/ko whatsapp closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "375/ko zalo compact dialog",
+      "pass": true
+    },
+    {
+      "test": "375/ko zalo brand icons have consistent dimensions",
+      "pass": true
+    },
+    {
+      "test": "375/ko zalo correct contact name",
+      "pass": true
+    },
+    {
+      "test": "375/ko zalo original direct channel preserved",
+      "pass": true
+    },
+    {
+      "test": "375/ko zalo no repeated links",
+      "pass": true
+    },
+    {
+      "test": "375/ko zalo verified QR link",
+      "pass": true
+    },
+    {
+      "test": "375/ko zalo square QR frame",
+      "pass": true
+    },
+    {
+      "test": "375/ko zalo closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "375/ko hotline compact dialog",
+      "pass": true
+    },
+    {
+      "test": "375/ko both click-to-call numbers",
+      "pass": true
+    },
+    {
+      "test": "375/ko hotline closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "375/ko same QR display size",
+      "pass": true
+    },
+    {
+      "test": "375/ko existing quotation form opens",
+      "pass": true
+    },
+    {
+      "test": "375/zh-CN factory image covers entire frame",
+      "pass": true
+    },
+    {
+      "test": "375/zh-CN factory height balanced",
+      "pass": true
+    },
+    {
+      "test": "375/zh-CN no page overflow",
+      "pass": true
+    },
+    {
+      "test": "375/zh-CN exactly four menu items",
+      "pass": true
+    },
+    {
+      "test": "375/zh-CN grouped channel labels",
+      "pass": true
+    },
+    {
+      "test": "375/zh-CN consistent row heights",
+      "pass": true
+    },
+    {
+      "test": "375/zh-CN whatsapp compact dialog",
+      "pass": true
+    },
+    {
+      "test": "375/zh-CN whatsapp brand icons have consistent dimensions",
+      "pass": true
+    },
+    {
+      "test": "375/zh-CN whatsapp correct contact name",
+      "pass": true
+    },
+    {
+      "test": "375/zh-CN whatsapp original direct channel preserved",
+      "pass": true
+    },
+    {
+      "test": "375/zh-CN whatsapp no repeated links",
+      "pass": true
+    },
+    {
+      "test": "375/zh-CN whatsapp square QR frame",
+      "pass": true
+    },
+    {
+      "test": "375/zh-CN whatsapp closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "375/zh-CN zalo compact dialog",
+      "pass": true
+    },
+    {
+      "test": "375/zh-CN zalo brand icons have consistent dimensions",
+      "pass": true
+    },
+    {
+      "test": "375/zh-CN zalo correct contact name",
+      "pass": true
+    },
+    {
+      "test": "375/zh-CN zalo original direct channel preserved",
+      "pass": true
+    },
+    {
+      "test": "375/zh-CN zalo no repeated links",
+      "pass": true
+    },
+    {
+      "test": "375/zh-CN zalo verified QR link",
+      "pass": true
+    },
+    {
+      "test": "375/zh-CN zalo square QR frame",
+      "pass": true
+    },
+    {
+      "test": "375/zh-CN zalo closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "375/zh-CN hotline compact dialog",
+      "pass": true
+    },
+    {
+      "test": "375/zh-CN both click-to-call numbers",
+      "pass": true
+    },
+    {
+      "test": "375/zh-CN hotline closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "375/zh-CN same QR display size",
+      "pass": true
+    },
+    {
+      "test": "375/zh-CN existing quotation form opens",
+      "pass": true
+    },
+    {
+      "test": "390/vi factory image covers entire frame",
+      "pass": true
+    },
+    {
+      "test": "390/vi factory height balanced",
+      "pass": true
+    },
+    {
+      "test": "390/vi no page overflow",
+      "pass": true
+    },
+    {
+      "test": "390/vi exactly four menu items",
+      "pass": true
+    },
+    {
+      "test": "390/vi grouped channel labels",
+      "pass": true
+    },
+    {
+      "test": "390/vi consistent row heights",
+      "pass": true
+    },
+    {
+      "test": "390/vi whatsapp compact dialog",
+      "pass": true
+    },
+    {
+      "test": "390/vi whatsapp brand icons have consistent dimensions",
+      "pass": true
+    },
+    {
+      "test": "390/vi whatsapp correct contact name",
+      "pass": true
+    },
+    {
+      "test": "390/vi whatsapp original direct channel preserved",
+      "pass": true
+    },
+    {
+      "test": "390/vi whatsapp no repeated links",
+      "pass": true
+    },
+    {
+      "test": "390/vi whatsapp square QR frame",
+      "pass": true
+    },
+    {
+      "test": "390/vi whatsapp closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "390/vi zalo compact dialog",
+      "pass": true
+    },
+    {
+      "test": "390/vi zalo brand icons have consistent dimensions",
+      "pass": true
+    },
+    {
+      "test": "390/vi zalo correct contact name",
+      "pass": true
+    },
+    {
+      "test": "390/vi zalo original direct channel preserved",
+      "pass": true
+    },
+    {
+      "test": "390/vi zalo no repeated links",
+      "pass": true
+    },
+    {
+      "test": "390/vi zalo verified QR link",
+      "pass": true
+    },
+    {
+      "test": "390/vi zalo square QR frame",
+      "pass": true
+    },
+    {
+      "test": "390/vi zalo closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "390/vi hotline compact dialog",
+      "pass": true
+    },
+    {
+      "test": "390/vi both click-to-call numbers",
+      "pass": true
+    },
+    {
+      "test": "390/vi hotline closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "390/vi same QR display size",
+      "pass": true
+    },
+    {
+      "test": "390/vi existing quotation form opens",
+      "pass": true
+    },
+    {
+      "test": "390/en factory image covers entire frame",
+      "pass": true
+    },
+    {
+      "test": "390/en factory height balanced",
+      "pass": true
+    },
+    {
+      "test": "390/en no page overflow",
+      "pass": true
+    },
+    {
+      "test": "390/en exactly four menu items",
+      "pass": true
+    },
+    {
+      "test": "390/en grouped channel labels",
+      "pass": true
+    },
+    {
+      "test": "390/en consistent row heights",
+      "pass": true
+    },
+    {
+      "test": "390/en whatsapp compact dialog",
+      "pass": true
+    },
+    {
+      "test": "390/en whatsapp brand icons have consistent dimensions",
+      "pass": true
+    },
+    {
+      "test": "390/en whatsapp correct contact name",
+      "pass": true
+    },
+    {
+      "test": "390/en whatsapp original direct channel preserved",
+      "pass": true
+    },
+    {
+      "test": "390/en whatsapp no repeated links",
+      "pass": true
+    },
+    {
+      "test": "390/en whatsapp square QR frame",
+      "pass": true
+    },
+    {
+      "test": "390/en whatsapp closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "390/en zalo compact dialog",
+      "pass": true
+    },
+    {
+      "test": "390/en zalo brand icons have consistent dimensions",
+      "pass": true
+    },
+    {
+      "test": "390/en zalo correct contact name",
+      "pass": true
+    },
+    {
+      "test": "390/en zalo original direct channel preserved",
+      "pass": true
+    },
+    {
+      "test": "390/en zalo no repeated links",
+      "pass": true
+    },
+    {
+      "test": "390/en zalo verified QR link",
+      "pass": true
+    },
+    {
+      "test": "390/en zalo square QR frame",
+      "pass": true
+    },
+    {
+      "test": "390/en zalo closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "390/en hotline compact dialog",
+      "pass": true
+    },
+    {
+      "test": "390/en both click-to-call numbers",
+      "pass": true
+    },
+    {
+      "test": "390/en hotline closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "390/en same QR display size",
+      "pass": true
+    },
+    {
+      "test": "390/en existing quotation form opens",
+      "pass": true
+    },
+    {
+      "test": "390/ko factory image covers entire frame",
+      "pass": true
+    },
+    {
+      "test": "390/ko factory height balanced",
+      "pass": true
+    },
+    {
+      "test": "390/ko no page overflow",
+      "pass": true
+    },
+    {
+      "test": "390/ko exactly four menu items",
+      "pass": true
+    },
+    {
+      "test": "390/ko grouped channel labels",
+      "pass": true
+    },
+    {
+      "test": "390/ko consistent row heights",
+      "pass": true
+    },
+    {
+      "test": "390/ko whatsapp compact dialog",
+      "pass": true
+    },
+    {
+      "test": "390/ko whatsapp brand icons have consistent dimensions",
+      "pass": true
+    },
+    {
+      "test": "390/ko whatsapp correct contact name",
+      "pass": true
+    },
+    {
+      "test": "390/ko whatsapp original direct channel preserved",
+      "pass": true
+    },
+    {
+      "test": "390/ko whatsapp no repeated links",
+      "pass": true
+    },
+    {
+      "test": "390/ko whatsapp square QR frame",
+      "pass": true
+    },
+    {
+      "test": "390/ko whatsapp closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "390/ko zalo compact dialog",
+      "pass": true
+    },
+    {
+      "test": "390/ko zalo brand icons have consistent dimensions",
+      "pass": true
+    },
+    {
+      "test": "390/ko zalo correct contact name",
+      "pass": true
+    },
+    {
+      "test": "390/ko zalo original direct channel preserved",
+      "pass": true
+    },
+    {
+      "test": "390/ko zalo no repeated links",
+      "pass": true
+    },
+    {
+      "test": "390/ko zalo verified QR link",
+      "pass": true
+    },
+    {
+      "test": "390/ko zalo square QR frame",
+      "pass": true
+    },
+    {
+      "test": "390/ko zalo closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "390/ko hotline compact dialog",
+      "pass": true
+    },
+    {
+      "test": "390/ko both click-to-call numbers",
+      "pass": true
+    },
+    {
+      "test": "390/ko hotline closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "390/ko same QR display size",
+      "pass": true
+    },
+    {
+      "test": "390/ko existing quotation form opens",
+      "pass": true
+    },
+    {
+      "test": "390/zh-CN factory image covers entire frame",
+      "pass": true
+    },
+    {
+      "test": "390/zh-CN factory height balanced",
+      "pass": true
+    },
+    {
+      "test": "390/zh-CN no page overflow",
+      "pass": true
+    },
+    {
+      "test": "390/zh-CN exactly four menu items",
+      "pass": true
+    },
+    {
+      "test": "390/zh-CN grouped channel labels",
+      "pass": true
+    },
+    {
+      "test": "390/zh-CN consistent row heights",
+      "pass": true
+    },
+    {
+      "test": "390/zh-CN whatsapp compact dialog",
+      "pass": true
+    },
+    {
+      "test": "390/zh-CN whatsapp brand icons have consistent dimensions",
+      "pass": true
+    },
+    {
+      "test": "390/zh-CN whatsapp correct contact name",
+      "pass": true
+    },
+    {
+      "test": "390/zh-CN whatsapp original direct channel preserved",
+      "pass": true
+    },
+    {
+      "test": "390/zh-CN whatsapp no repeated links",
+      "pass": true
+    },
+    {
+      "test": "390/zh-CN whatsapp square QR frame",
+      "pass": true
+    },
+    {
+      "test": "390/zh-CN whatsapp closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "390/zh-CN zalo compact dialog",
+      "pass": true
+    },
+    {
+      "test": "390/zh-CN zalo brand icons have consistent dimensions",
+      "pass": true
+    },
+    {
+      "test": "390/zh-CN zalo correct contact name",
+      "pass": true
+    },
+    {
+      "test": "390/zh-CN zalo original direct channel preserved",
+      "pass": true
+    },
+    {
+      "test": "390/zh-CN zalo no repeated links",
+      "pass": true
+    },
+    {
+      "test": "390/zh-CN zalo verified QR link",
+      "pass": true
+    },
+    {
+      "test": "390/zh-CN zalo square QR frame",
+      "pass": true
+    },
+    {
+      "test": "390/zh-CN zalo closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "390/zh-CN hotline compact dialog",
+      "pass": true
+    },
+    {
+      "test": "390/zh-CN both click-to-call numbers",
+      "pass": true
+    },
+    {
+      "test": "390/zh-CN hotline closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "390/zh-CN same QR display size",
+      "pass": true
+    },
+    {
+      "test": "390/zh-CN existing quotation form opens",
+      "pass": true
+    },
+    {
+      "test": "768/vi factory image covers entire frame",
+      "pass": true
+    },
+    {
+      "test": "768/vi factory height balanced",
+      "pass": true
+    },
+    {
+      "test": "768/vi no page overflow",
+      "pass": true
+    },
+    {
+      "test": "768/vi exactly four menu items",
+      "pass": true
+    },
+    {
+      "test": "768/vi grouped channel labels",
+      "pass": true
+    },
+    {
+      "test": "768/vi consistent row heights",
+      "pass": true
+    },
+    {
+      "test": "768/vi whatsapp compact dialog",
+      "pass": true
+    },
+    {
+      "test": "768/vi whatsapp brand icons have consistent dimensions",
+      "pass": true
+    },
+    {
+      "test": "768/vi whatsapp correct contact name",
+      "pass": true
+    },
+    {
+      "test": "768/vi whatsapp original direct channel preserved",
+      "pass": true
+    },
+    {
+      "test": "768/vi whatsapp no repeated links",
+      "pass": true
+    },
+    {
+      "test": "768/vi whatsapp square QR frame",
+      "pass": true
+    },
+    {
+      "test": "768/vi whatsapp closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "768/vi zalo compact dialog",
+      "pass": true
+    },
+    {
+      "test": "768/vi zalo brand icons have consistent dimensions",
+      "pass": true
+    },
+    {
+      "test": "768/vi zalo correct contact name",
+      "pass": true
+    },
+    {
+      "test": "768/vi zalo original direct channel preserved",
+      "pass": true
+    },
+    {
+      "test": "768/vi zalo no repeated links",
+      "pass": true
+    },
+    {
+      "test": "768/vi zalo verified QR link",
+      "pass": true
+    },
+    {
+      "test": "768/vi zalo square QR frame",
+      "pass": true
+    },
+    {
+      "test": "768/vi zalo closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "768/vi hotline compact dialog",
+      "pass": true
+    },
+    {
+      "test": "768/vi both click-to-call numbers",
+      "pass": true
+    },
+    {
+      "test": "768/vi hotline closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "768/vi same QR display size",
+      "pass": true
+    },
+    {
+      "test": "768/vi existing quotation form opens",
+      "pass": true
+    },
+    {
+      "test": "768/en factory image covers entire frame",
+      "pass": true
+    },
+    {
+      "test": "768/en factory height balanced",
+      "pass": true
+    },
+    {
+      "test": "768/en no page overflow",
+      "pass": true
+    },
+    {
+      "test": "768/en exactly four menu items",
+      "pass": true
+    },
+    {
+      "test": "768/en grouped channel labels",
+      "pass": true
+    },
+    {
+      "test": "768/en consistent row heights",
+      "pass": true
+    },
+    {
+      "test": "768/en whatsapp compact dialog",
+      "pass": true
+    },
+    {
+      "test": "768/en whatsapp brand icons have consistent dimensions",
+      "pass": true
+    },
+    {
+      "test": "768/en whatsapp correct contact name",
+      "pass": true
+    },
+    {
+      "test": "768/en whatsapp original direct channel preserved",
+      "pass": true
+    },
+    {
+      "test": "768/en whatsapp no repeated links",
+      "pass": true
+    },
+    {
+      "test": "768/en whatsapp square QR frame",
+      "pass": true
+    },
+    {
+      "test": "768/en whatsapp closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "768/en zalo compact dialog",
+      "pass": true
+    },
+    {
+      "test": "768/en zalo brand icons have consistent dimensions",
+      "pass": true
+    },
+    {
+      "test": "768/en zalo correct contact name",
+      "pass": true
+    },
+    {
+      "test": "768/en zalo original direct channel preserved",
+      "pass": true
+    },
+    {
+      "test": "768/en zalo no repeated links",
+      "pass": true
+    },
+    {
+      "test": "768/en zalo verified QR link",
+      "pass": true
+    },
+    {
+      "test": "768/en zalo square QR frame",
+      "pass": true
+    },
+    {
+      "test": "768/en zalo closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "768/en hotline compact dialog",
+      "pass": true
+    },
+    {
+      "test": "768/en both click-to-call numbers",
+      "pass": true
+    },
+    {
+      "test": "768/en hotline closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "768/en same QR display size",
+      "pass": true
+    },
+    {
+      "test": "768/en existing quotation form opens",
+      "pass": true
+    },
+    {
+      "test": "768/ko factory image covers entire frame",
+      "pass": true
+    },
+    {
+      "test": "768/ko factory height balanced",
+      "pass": true
+    },
+    {
+      "test": "768/ko no page overflow",
+      "pass": true
+    },
+    {
+      "test": "768/ko exactly four menu items",
+      "pass": true
+    },
+    {
+      "test": "768/ko grouped channel labels",
+      "pass": true
+    },
+    {
+      "test": "768/ko consistent row heights",
+      "pass": true
+    },
+    {
+      "test": "768/ko whatsapp compact dialog",
+      "pass": true
+    },
+    {
+      "test": "768/ko whatsapp brand icons have consistent dimensions",
+      "pass": true
+    },
+    {
+      "test": "768/ko whatsapp correct contact name",
+      "pass": true
+    },
+    {
+      "test": "768/ko whatsapp original direct channel preserved",
+      "pass": true
+    },
+    {
+      "test": "768/ko whatsapp no repeated links",
+      "pass": true
+    },
+    {
+      "test": "768/ko whatsapp square QR frame",
+      "pass": true
+    },
+    {
+      "test": "768/ko whatsapp closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "768/ko zalo compact dialog",
+      "pass": true
+    },
+    {
+      "test": "768/ko zalo brand icons have consistent dimensions",
+      "pass": true
+    },
+    {
+      "test": "768/ko zalo correct contact name",
+      "pass": true
+    },
+    {
+      "test": "768/ko zalo original direct channel preserved",
+      "pass": true
+    },
+    {
+      "test": "768/ko zalo no repeated links",
+      "pass": true
+    },
+    {
+      "test": "768/ko zalo verified QR link",
+      "pass": true
+    },
+    {
+      "test": "768/ko zalo square QR frame",
+      "pass": true
+    },
+    {
+      "test": "768/ko zalo closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "768/ko hotline compact dialog",
+      "pass": true
+    },
+    {
+      "test": "768/ko both click-to-call numbers",
+      "pass": true
+    },
+    {
+      "test": "768/ko hotline closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "768/ko same QR display size",
+      "pass": true
+    },
+    {
+      "test": "768/ko existing quotation form opens",
+      "pass": true
+    },
+    {
+      "test": "768/zh-CN factory image covers entire frame",
+      "pass": true
+    },
+    {
+      "test": "768/zh-CN factory height balanced",
+      "pass": true
+    },
+    {
+      "test": "768/zh-CN no page overflow",
+      "pass": true
+    },
+    {
+      "test": "768/zh-CN exactly four menu items",
+      "pass": true
+    },
+    {
+      "test": "768/zh-CN grouped channel labels",
+      "pass": true
+    },
+    {
+      "test": "768/zh-CN consistent row heights",
+      "pass": true
+    },
+    {
+      "test": "768/zh-CN whatsapp compact dialog",
+      "pass": true
+    },
+    {
+      "test": "768/zh-CN whatsapp brand icons have consistent dimensions",
+      "pass": true
+    },
+    {
+      "test": "768/zh-CN whatsapp correct contact name",
+      "pass": true
+    },
+    {
+      "test": "768/zh-CN whatsapp original direct channel preserved",
+      "pass": true
+    },
+    {
+      "test": "768/zh-CN whatsapp no repeated links",
+      "pass": true
+    },
+    {
+      "test": "768/zh-CN whatsapp square QR frame",
+      "pass": true
+    },
+    {
+      "test": "768/zh-CN whatsapp closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "768/zh-CN zalo compact dialog",
+      "pass": true
+    },
+    {
+      "test": "768/zh-CN zalo brand icons have consistent dimensions",
+      "pass": true
+    },
+    {
+      "test": "768/zh-CN zalo correct contact name",
+      "pass": true
+    },
+    {
+      "test": "768/zh-CN zalo original direct channel preserved",
+      "pass": true
+    },
+    {
+      "test": "768/zh-CN zalo no repeated links",
+      "pass": true
+    },
+    {
+      "test": "768/zh-CN zalo verified QR link",
+      "pass": true
+    },
+    {
+      "test": "768/zh-CN zalo square QR frame",
+      "pass": true
+    },
+    {
+      "test": "768/zh-CN zalo closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "768/zh-CN hotline compact dialog",
+      "pass": true
+    },
+    {
+      "test": "768/zh-CN both click-to-call numbers",
+      "pass": true
+    },
+    {
+      "test": "768/zh-CN hotline closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "768/zh-CN same QR display size",
+      "pass": true
+    },
+    {
+      "test": "768/zh-CN existing quotation form opens",
+      "pass": true
+    },
+    {
+      "test": "1024/vi factory image covers entire frame",
+      "pass": true
+    },
+    {
+      "test": "1024/vi factory height balanced",
+      "pass": true
+    },
+    {
+      "test": "1024/vi no page overflow",
+      "pass": true
+    },
+    {
+      "test": "1024/vi exactly four menu items",
+      "pass": true
+    },
+    {
+      "test": "1024/vi grouped channel labels",
+      "pass": true
+    },
+    {
+      "test": "1024/vi consistent row heights",
+      "pass": true
+    },
+    {
+      "test": "1024/vi whatsapp compact dialog",
+      "pass": true
+    },
+    {
+      "test": "1024/vi whatsapp brand icons have consistent dimensions",
+      "pass": true
+    },
+    {
+      "test": "1024/vi whatsapp correct contact name",
+      "pass": true
+    },
+    {
+      "test": "1024/vi whatsapp original direct channel preserved",
+      "pass": true
+    },
+    {
+      "test": "1024/vi whatsapp no repeated links",
+      "pass": true
+    },
+    {
+      "test": "1024/vi whatsapp square QR frame",
+      "pass": true
+    },
+    {
+      "test": "1024/vi whatsapp closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "1024/vi zalo compact dialog",
+      "pass": true
+    },
+    {
+      "test": "1024/vi zalo brand icons have consistent dimensions",
+      "pass": true
+    },
+    {
+      "test": "1024/vi zalo correct contact name",
+      "pass": true
+    },
+    {
+      "test": "1024/vi zalo original direct channel preserved",
+      "pass": true
+    },
+    {
+      "test": "1024/vi zalo no repeated links",
+      "pass": true
+    },
+    {
+      "test": "1024/vi zalo verified QR link",
+      "pass": true
+    },
+    {
+      "test": "1024/vi zalo square QR frame",
+      "pass": true
+    },
+    {
+      "test": "1024/vi zalo closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "1024/vi hotline compact dialog",
+      "pass": true
+    },
+    {
+      "test": "1024/vi both click-to-call numbers",
+      "pass": true
+    },
+    {
+      "test": "1024/vi hotline closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "1024/vi same QR display size",
+      "pass": true
+    },
+    {
+      "test": "1024/vi existing quotation form opens",
+      "pass": true
+    },
+    {
+      "test": "1024/en factory image covers entire frame",
+      "pass": true
+    },
+    {
+      "test": "1024/en factory height balanced",
+      "pass": true
+    },
+    {
+      "test": "1024/en no page overflow",
+      "pass": true
+    },
+    {
+      "test": "1024/en exactly four menu items",
+      "pass": true
+    },
+    {
+      "test": "1024/en grouped channel labels",
+      "pass": true
+    },
+    {
+      "test": "1024/en consistent row heights",
+      "pass": true
+    },
+    {
+      "test": "1024/en whatsapp compact dialog",
+      "pass": true
+    },
+    {
+      "test": "1024/en whatsapp brand icons have consistent dimensions",
+      "pass": true
+    },
+    {
+      "test": "1024/en whatsapp correct contact name",
+      "pass": true
+    },
+    {
+      "test": "1024/en whatsapp original direct channel preserved",
+      "pass": true
+    },
+    {
+      "test": "1024/en whatsapp no repeated links",
+      "pass": true
+    },
+    {
+      "test": "1024/en whatsapp square QR frame",
+      "pass": true
+    },
+    {
+      "test": "1024/en whatsapp closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "1024/en zalo compact dialog",
+      "pass": true
+    },
+    {
+      "test": "1024/en zalo brand icons have consistent dimensions",
+      "pass": true
+    },
+    {
+      "test": "1024/en zalo correct contact name",
+      "pass": true
+    },
+    {
+      "test": "1024/en zalo original direct channel preserved",
+      "pass": true
+    },
+    {
+      "test": "1024/en zalo no repeated links",
+      "pass": true
+    },
+    {
+      "test": "1024/en zalo verified QR link",
+      "pass": true
+    },
+    {
+      "test": "1024/en zalo square QR frame",
+      "pass": true
+    },
+    {
+      "test": "1024/en zalo closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "1024/en hotline compact dialog",
+      "pass": true
+    },
+    {
+      "test": "1024/en both click-to-call numbers",
+      "pass": true
+    },
+    {
+      "test": "1024/en hotline closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "1024/en same QR display size",
+      "pass": true
+    },
+    {
+      "test": "1024/en existing quotation form opens",
+      "pass": true
+    },
+    {
+      "test": "1024/ko factory image covers entire frame",
+      "pass": true
+    },
+    {
+      "test": "1024/ko factory height balanced",
+      "pass": true
+    },
+    {
+      "test": "1024/ko no page overflow",
+      "pass": true
+    },
+    {
+      "test": "1024/ko exactly four menu items",
+      "pass": true
+    },
+    {
+      "test": "1024/ko grouped channel labels",
+      "pass": true
+    },
+    {
+      "test": "1024/ko consistent row heights",
+      "pass": true
+    },
+    {
+      "test": "1024/ko whatsapp compact dialog",
+      "pass": true
+    },
+    {
+      "test": "1024/ko whatsapp brand icons have consistent dimensions",
+      "pass": true
+    },
+    {
+      "test": "1024/ko whatsapp correct contact name",
+      "pass": true
+    },
+    {
+      "test": "1024/ko whatsapp original direct channel preserved",
+      "pass": true
+    },
+    {
+      "test": "1024/ko whatsapp no repeated links",
+      "pass": true
+    },
+    {
+      "test": "1024/ko whatsapp square QR frame",
+      "pass": true
+    },
+    {
+      "test": "1024/ko whatsapp closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "1024/ko zalo compact dialog",
+      "pass": true
+    },
+    {
+      "test": "1024/ko zalo brand icons have consistent dimensions",
+      "pass": true
+    },
+    {
+      "test": "1024/ko zalo correct contact name",
+      "pass": true
+    },
+    {
+      "test": "1024/ko zalo original direct channel preserved",
+      "pass": true
+    },
+    {
+      "test": "1024/ko zalo no repeated links",
+      "pass": true
+    },
+    {
+      "test": "1024/ko zalo verified QR link",
+      "pass": true
+    },
+    {
+      "test": "1024/ko zalo square QR frame",
+      "pass": true
+    },
+    {
+      "test": "1024/ko zalo closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "1024/ko hotline compact dialog",
+      "pass": true
+    },
+    {
+      "test": "1024/ko both click-to-call numbers",
+      "pass": true
+    },
+    {
+      "test": "1024/ko hotline closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "1024/ko same QR display size",
+      "pass": true
+    },
+    {
+      "test": "1024/ko existing quotation form opens",
+      "pass": true
+    },
+    {
+      "test": "1024/zh-CN factory image covers entire frame",
+      "pass": true
+    },
+    {
+      "test": "1024/zh-CN factory height balanced",
+      "pass": true
+    },
+    {
+      "test": "1024/zh-CN no page overflow",
+      "pass": true
+    },
+    {
+      "test": "1024/zh-CN exactly four menu items",
+      "pass": true
+    },
+    {
+      "test": "1024/zh-CN grouped channel labels",
+      "pass": true
+    },
+    {
+      "test": "1024/zh-CN consistent row heights",
+      "pass": true
+    },
+    {
+      "test": "1024/zh-CN whatsapp compact dialog",
+      "pass": true
+    },
+    {
+      "test": "1024/zh-CN whatsapp brand icons have consistent dimensions",
+      "pass": true
+    },
+    {
+      "test": "1024/zh-CN whatsapp correct contact name",
+      "pass": true
+    },
+    {
+      "test": "1024/zh-CN whatsapp original direct channel preserved",
+      "pass": true
+    },
+    {
+      "test": "1024/zh-CN whatsapp no repeated links",
+      "pass": true
+    },
+    {
+      "test": "1024/zh-CN whatsapp square QR frame",
+      "pass": true
+    },
+    {
+      "test": "1024/zh-CN whatsapp closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "1024/zh-CN zalo compact dialog",
+      "pass": true
+    },
+    {
+      "test": "1024/zh-CN zalo brand icons have consistent dimensions",
+      "pass": true
+    },
+    {
+      "test": "1024/zh-CN zalo correct contact name",
+      "pass": true
+    },
+    {
+      "test": "1024/zh-CN zalo original direct channel preserved",
+      "pass": true
+    },
+    {
+      "test": "1024/zh-CN zalo no repeated links",
+      "pass": true
+    },
+    {
+      "test": "1024/zh-CN zalo verified QR link",
+      "pass": true
+    },
+    {
+      "test": "1024/zh-CN zalo square QR frame",
+      "pass": true
+    },
+    {
+      "test": "1024/zh-CN zalo closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "1024/zh-CN hotline compact dialog",
+      "pass": true
+    },
+    {
+      "test": "1024/zh-CN both click-to-call numbers",
+      "pass": true
+    },
+    {
+      "test": "1024/zh-CN hotline closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "1024/zh-CN same QR display size",
+      "pass": true
+    },
+    {
+      "test": "1024/zh-CN existing quotation form opens",
+      "pass": true
+    },
+    {
+      "test": "1440/vi factory image covers entire frame",
+      "pass": true
+    },
+    {
+      "test": "1440/vi factory height balanced",
+      "pass": true
+    },
+    {
+      "test": "1440/vi no page overflow",
+      "pass": true
+    },
+    {
+      "test": "1440/vi exactly four menu items",
+      "pass": true
+    },
+    {
+      "test": "1440/vi grouped channel labels",
+      "pass": true
+    },
+    {
+      "test": "1440/vi consistent row heights",
+      "pass": true
+    },
+    {
+      "test": "1440/vi whatsapp compact dialog",
+      "pass": true
+    },
+    {
+      "test": "1440/vi whatsapp brand icons have consistent dimensions",
+      "pass": true
+    },
+    {
+      "test": "1440/vi whatsapp correct contact name",
+      "pass": true
+    },
+    {
+      "test": "1440/vi whatsapp original direct channel preserved",
+      "pass": true
+    },
+    {
+      "test": "1440/vi whatsapp no repeated links",
+      "pass": true
+    },
+    {
+      "test": "1440/vi whatsapp square QR frame",
+      "pass": true
+    },
+    {
+      "test": "1440/vi whatsapp closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "1440/vi zalo compact dialog",
+      "pass": true
+    },
+    {
+      "test": "1440/vi zalo brand icons have consistent dimensions",
+      "pass": true
+    },
+    {
+      "test": "1440/vi zalo correct contact name",
+      "pass": true
+    },
+    {
+      "test": "1440/vi zalo original direct channel preserved",
+      "pass": true
+    },
+    {
+      "test": "1440/vi zalo no repeated links",
+      "pass": true
+    },
+    {
+      "test": "1440/vi zalo verified QR link",
+      "pass": true
+    },
+    {
+      "test": "1440/vi zalo square QR frame",
+      "pass": true
+    },
+    {
+      "test": "1440/vi zalo closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "1440/vi hotline compact dialog",
+      "pass": true
+    },
+    {
+      "test": "1440/vi both click-to-call numbers",
+      "pass": true
+    },
+    {
+      "test": "1440/vi hotline closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "1440/vi same QR display size",
+      "pass": true
+    },
+    {
+      "test": "1440/vi existing quotation form opens",
+      "pass": true
+    },
+    {
+      "test": "1440/en factory image covers entire frame",
+      "pass": true
+    },
+    {
+      "test": "1440/en factory height balanced",
+      "pass": true
+    },
+    {
+      "test": "1440/en no page overflow",
+      "pass": true
+    },
+    {
+      "test": "1440/en exactly four menu items",
+      "pass": true
+    },
+    {
+      "test": "1440/en grouped channel labels",
+      "pass": true
+    },
+    {
+      "test": "1440/en consistent row heights",
+      "pass": true
+    },
+    {
+      "test": "1440/en whatsapp compact dialog",
+      "pass": true
+    },
+    {
+      "test": "1440/en whatsapp brand icons have consistent dimensions",
+      "pass": true
+    },
+    {
+      "test": "1440/en whatsapp correct contact name",
+      "pass": true
+    },
+    {
+      "test": "1440/en whatsapp original direct channel preserved",
+      "pass": true
+    },
+    {
+      "test": "1440/en whatsapp no repeated links",
+      "pass": true
+    },
+    {
+      "test": "1440/en whatsapp square QR frame",
+      "pass": true
+    },
+    {
+      "test": "1440/en whatsapp closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "1440/en zalo compact dialog",
+      "pass": true
+    },
+    {
+      "test": "1440/en zalo brand icons have consistent dimensions",
+      "pass": true
+    },
+    {
+      "test": "1440/en zalo correct contact name",
+      "pass": true
+    },
+    {
+      "test": "1440/en zalo original direct channel preserved",
+      "pass": true
+    },
+    {
+      "test": "1440/en zalo no repeated links",
+      "pass": true
+    },
+    {
+      "test": "1440/en zalo verified QR link",
+      "pass": true
+    },
+    {
+      "test": "1440/en zalo square QR frame",
+      "pass": true
+    },
+    {
+      "test": "1440/en zalo closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "1440/en hotline compact dialog",
+      "pass": true
+    },
+    {
+      "test": "1440/en both click-to-call numbers",
+      "pass": true
+    },
+    {
+      "test": "1440/en hotline closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "1440/en same QR display size",
+      "pass": true
+    },
+    {
+      "test": "1440/en existing quotation form opens",
+      "pass": true
+    },
+    {
+      "test": "1440/ko factory image covers entire frame",
+      "pass": true
+    },
+    {
+      "test": "1440/ko factory height balanced",
+      "pass": true
+    },
+    {
+      "test": "1440/ko no page overflow",
+      "pass": true
+    },
+    {
+      "test": "1440/ko exactly four menu items",
+      "pass": true
+    },
+    {
+      "test": "1440/ko grouped channel labels",
+      "pass": true
+    },
+    {
+      "test": "1440/ko consistent row heights",
+      "pass": true
+    },
+    {
+      "test": "1440/ko whatsapp compact dialog",
+      "pass": true
+    },
+    {
+      "test": "1440/ko whatsapp brand icons have consistent dimensions",
+      "pass": true
+    },
+    {
+      "test": "1440/ko whatsapp correct contact name",
+      "pass": true
+    },
+    {
+      "test": "1440/ko whatsapp original direct channel preserved",
+      "pass": true
+    },
+    {
+      "test": "1440/ko whatsapp no repeated links",
+      "pass": true
+    },
+    {
+      "test": "1440/ko whatsapp square QR frame",
+      "pass": true
+    },
+    {
+      "test": "1440/ko whatsapp closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "1440/ko zalo compact dialog",
+      "pass": true
+    },
+    {
+      "test": "1440/ko zalo brand icons have consistent dimensions",
+      "pass": true
+    },
+    {
+      "test": "1440/ko zalo correct contact name",
+      "pass": true
+    },
+    {
+      "test": "1440/ko zalo original direct channel preserved",
+      "pass": true
+    },
+    {
+      "test": "1440/ko zalo no repeated links",
+      "pass": true
+    },
+    {
+      "test": "1440/ko zalo verified QR link",
+      "pass": true
+    },
+    {
+      "test": "1440/ko zalo square QR frame",
+      "pass": true
+    },
+    {
+      "test": "1440/ko zalo closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "1440/ko hotline compact dialog",
+      "pass": true
+    },
+    {
+      "test": "1440/ko both click-to-call numbers",
+      "pass": true
+    },
+    {
+      "test": "1440/ko hotline closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "1440/ko same QR display size",
+      "pass": true
+    },
+    {
+      "test": "1440/ko existing quotation form opens",
+      "pass": true
+    },
+    {
+      "test": "1440/zh-CN factory image covers entire frame",
+      "pass": true
+    },
+    {
+      "test": "1440/zh-CN factory height balanced",
+      "pass": true
+    },
+    {
+      "test": "1440/zh-CN no page overflow",
+      "pass": true
+    },
+    {
+      "test": "1440/zh-CN exactly four menu items",
+      "pass": true
+    },
+    {
+      "test": "1440/zh-CN grouped channel labels",
+      "pass": true
+    },
+    {
+      "test": "1440/zh-CN consistent row heights",
+      "pass": true
+    },
+    {
+      "test": "1440/zh-CN whatsapp compact dialog",
+      "pass": true
+    },
+    {
+      "test": "1440/zh-CN whatsapp brand icons have consistent dimensions",
+      "pass": true
+    },
+    {
+      "test": "1440/zh-CN whatsapp correct contact name",
+      "pass": true
+    },
+    {
+      "test": "1440/zh-CN whatsapp original direct channel preserved",
+      "pass": true
+    },
+    {
+      "test": "1440/zh-CN whatsapp no repeated links",
+      "pass": true
+    },
+    {
+      "test": "1440/zh-CN whatsapp square QR frame",
+      "pass": true
+    },
+    {
+      "test": "1440/zh-CN whatsapp closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "1440/zh-CN zalo compact dialog",
+      "pass": true
+    },
+    {
+      "test": "1440/zh-CN zalo brand icons have consistent dimensions",
+      "pass": true
+    },
+    {
+      "test": "1440/zh-CN zalo correct contact name",
+      "pass": true
+    },
+    {
+      "test": "1440/zh-CN zalo original direct channel preserved",
+      "pass": true
+    },
+    {
+      "test": "1440/zh-CN zalo no repeated links",
+      "pass": true
+    },
+    {
+      "test": "1440/zh-CN zalo verified QR link",
+      "pass": true
+    },
+    {
+      "test": "1440/zh-CN zalo square QR frame",
+      "pass": true
+    },
+    {
+      "test": "1440/zh-CN zalo closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "1440/zh-CN hotline compact dialog",
+      "pass": true
+    },
+    {
+      "test": "1440/zh-CN both click-to-call numbers",
+      "pass": true
+    },
+    {
+      "test": "1440/zh-CN hotline closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "1440/zh-CN same QR display size",
+      "pass": true
+    },
+    {
+      "test": "1440/zh-CN existing quotation form opens",
+      "pass": true
+    },
+    {
+      "test": "1920/vi factory image covers entire frame",
+      "pass": true
+    },
+    {
+      "test": "1920/vi factory height balanced",
+      "pass": true
+    },
+    {
+      "test": "1920/vi no page overflow",
+      "pass": true
+    },
+    {
+      "test": "1920/vi exactly four menu items",
+      "pass": true
+    },
+    {
+      "test": "1920/vi grouped channel labels",
+      "pass": true
+    },
+    {
+      "test": "1920/vi consistent row heights",
+      "pass": true
+    },
+    {
+      "test": "1920/vi whatsapp compact dialog",
+      "pass": true
+    },
+    {
+      "test": "1920/vi whatsapp brand icons have consistent dimensions",
+      "pass": true
+    },
+    {
+      "test": "1920/vi whatsapp correct contact name",
+      "pass": true
+    },
+    {
+      "test": "1920/vi whatsapp original direct channel preserved",
+      "pass": true
+    },
+    {
+      "test": "1920/vi whatsapp no repeated links",
+      "pass": true
+    },
+    {
+      "test": "1920/vi whatsapp square QR frame",
+      "pass": true
+    },
+    {
+      "test": "1920/vi whatsapp closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "1920/vi zalo compact dialog",
+      "pass": true
+    },
+    {
+      "test": "1920/vi zalo brand icons have consistent dimensions",
+      "pass": true
+    },
+    {
+      "test": "1920/vi zalo correct contact name",
+      "pass": true
+    },
+    {
+      "test": "1920/vi zalo original direct channel preserved",
+      "pass": true
+    },
+    {
+      "test": "1920/vi zalo no repeated links",
+      "pass": true
+    },
+    {
+      "test": "1920/vi zalo verified QR link",
+      "pass": true
+    },
+    {
+      "test": "1920/vi zalo square QR frame",
+      "pass": true
+    },
+    {
+      "test": "1920/vi zalo closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "1920/vi hotline compact dialog",
+      "pass": true
+    },
+    {
+      "test": "1920/vi both click-to-call numbers",
+      "pass": true
+    },
+    {
+      "test": "1920/vi hotline closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "1920/vi same QR display size",
+      "pass": true
+    },
+    {
+      "test": "1920/vi existing quotation form opens",
+      "pass": true
+    },
+    {
+      "test": "1920/en factory image covers entire frame",
+      "pass": true
+    },
+    {
+      "test": "1920/en factory height balanced",
+      "pass": true
+    },
+    {
+      "test": "1920/en no page overflow",
+      "pass": true
+    },
+    {
+      "test": "1920/en exactly four menu items",
+      "pass": true
+    },
+    {
+      "test": "1920/en grouped channel labels",
+      "pass": true
+    },
+    {
+      "test": "1920/en consistent row heights",
+      "pass": true
+    },
+    {
+      "test": "1920/en whatsapp compact dialog",
+      "pass": true
+    },
+    {
+      "test": "1920/en whatsapp brand icons have consistent dimensions",
+      "pass": true
+    },
+    {
+      "test": "1920/en whatsapp correct contact name",
+      "pass": true
+    },
+    {
+      "test": "1920/en whatsapp original direct channel preserved",
+      "pass": true
+    },
+    {
+      "test": "1920/en whatsapp no repeated links",
+      "pass": true
+    },
+    {
+      "test": "1920/en whatsapp square QR frame",
+      "pass": true
+    },
+    {
+      "test": "1920/en whatsapp closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "1920/en zalo compact dialog",
+      "pass": true
+    },
+    {
+      "test": "1920/en zalo brand icons have consistent dimensions",
+      "pass": true
+    },
+    {
+      "test": "1920/en zalo correct contact name",
+      "pass": true
+    },
+    {
+      "test": "1920/en zalo original direct channel preserved",
+      "pass": true
+    },
+    {
+      "test": "1920/en zalo no repeated links",
+      "pass": true
+    },
+    {
+      "test": "1920/en zalo verified QR link",
+      "pass": true
+    },
+    {
+      "test": "1920/en zalo square QR frame",
+      "pass": true
+    },
+    {
+      "test": "1920/en zalo closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "1920/en hotline compact dialog",
+      "pass": true
+    },
+    {
+      "test": "1920/en both click-to-call numbers",
+      "pass": true
+    },
+    {
+      "test": "1920/en hotline closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "1920/en same QR display size",
+      "pass": true
+    },
+    {
+      "test": "1920/en existing quotation form opens",
+      "pass": true
+    },
+    {
+      "test": "1920/ko factory image covers entire frame",
+      "pass": true
+    },
+    {
+      "test": "1920/ko factory height balanced",
+      "pass": true
+    },
+    {
+      "test": "1920/ko no page overflow",
+      "pass": true
+    },
+    {
+      "test": "1920/ko exactly four menu items",
+      "pass": true
+    },
+    {
+      "test": "1920/ko grouped channel labels",
+      "pass": true
+    },
+    {
+      "test": "1920/ko consistent row heights",
+      "pass": true
+    },
+    {
+      "test": "1920/ko whatsapp compact dialog",
+      "pass": true
+    },
+    {
+      "test": "1920/ko whatsapp brand icons have consistent dimensions",
+      "pass": true
+    },
+    {
+      "test": "1920/ko whatsapp correct contact name",
+      "pass": true
+    },
+    {
+      "test": "1920/ko whatsapp original direct channel preserved",
+      "pass": true
+    },
+    {
+      "test": "1920/ko whatsapp no repeated links",
+      "pass": true
+    },
+    {
+      "test": "1920/ko whatsapp square QR frame",
+      "pass": true
+    },
+    {
+      "test": "1920/ko whatsapp closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "1920/ko zalo compact dialog",
+      "pass": true
+    },
+    {
+      "test": "1920/ko zalo brand icons have consistent dimensions",
+      "pass": true
+    },
+    {
+      "test": "1920/ko zalo correct contact name",
+      "pass": true
+    },
+    {
+      "test": "1920/ko zalo original direct channel preserved",
+      "pass": true
+    },
+    {
+      "test": "1920/ko zalo no repeated links",
+      "pass": true
+    },
+    {
+      "test": "1920/ko zalo verified QR link",
+      "pass": true
+    },
+    {
+      "test": "1920/ko zalo square QR frame",
+      "pass": true
+    },
+    {
+      "test": "1920/ko zalo closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "1920/ko hotline compact dialog",
+      "pass": true
+    },
+    {
+      "test": "1920/ko both click-to-call numbers",
+      "pass": true
+    },
+    {
+      "test": "1920/ko hotline closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "1920/ko same QR display size",
+      "pass": true
+    },
+    {
+      "test": "1920/ko existing quotation form opens",
+      "pass": true
+    },
+    {
+      "test": "1920/zh-CN factory image covers entire frame",
+      "pass": true
+    },
+    {
+      "test": "1920/zh-CN factory height balanced",
+      "pass": true
+    },
+    {
+      "test": "1920/zh-CN no page overflow",
+      "pass": true
+    },
+    {
+      "test": "1920/zh-CN exactly four menu items",
+      "pass": true
+    },
+    {
+      "test": "1920/zh-CN grouped channel labels",
+      "pass": true
+    },
+    {
+      "test": "1920/zh-CN consistent row heights",
+      "pass": true
+    },
+    {
+      "test": "1920/zh-CN whatsapp compact dialog",
+      "pass": true
+    },
+    {
+      "test": "1920/zh-CN whatsapp brand icons have consistent dimensions",
+      "pass": true
+    },
+    {
+      "test": "1920/zh-CN whatsapp correct contact name",
+      "pass": true
+    },
+    {
+      "test": "1920/zh-CN whatsapp original direct channel preserved",
+      "pass": true
+    },
+    {
+      "test": "1920/zh-CN whatsapp no repeated links",
+      "pass": true
+    },
+    {
+      "test": "1920/zh-CN whatsapp square QR frame",
+      "pass": true
+    },
+    {
+      "test": "1920/zh-CN whatsapp closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "1920/zh-CN zalo compact dialog",
+      "pass": true
+    },
+    {
+      "test": "1920/zh-CN zalo brand icons have consistent dimensions",
+      "pass": true
+    },
+    {
+      "test": "1920/zh-CN zalo correct contact name",
+      "pass": true
+    },
+    {
+      "test": "1920/zh-CN zalo original direct channel preserved",
+      "pass": true
+    },
+    {
+      "test": "1920/zh-CN zalo no repeated links",
+      "pass": true
+    },
+    {
+      "test": "1920/zh-CN zalo verified QR link",
+      "pass": true
+    },
+    {
+      "test": "1920/zh-CN zalo square QR frame",
+      "pass": true
+    },
+    {
+      "test": "1920/zh-CN zalo closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "1920/zh-CN hotline compact dialog",
+      "pass": true
+    },
+    {
+      "test": "1920/zh-CN both click-to-call numbers",
+      "pass": true
+    },
+    {
+      "test": "1920/zh-CN hotline closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "1920/zh-CN same QR display size",
+      "pass": true
+    },
+    {
+      "test": "1920/zh-CN existing quotation form opens",
+      "pass": true
+    },
+    {
+      "test": "375/ cover frame 0",
+      "pass": true
+    },
+    {
+      "test": "375/ cover frame 1",
+      "pass": true
+    },
+    {
+      "test": "375/ cover frame 2",
+      "pass": true
+    },
+    {
+      "test": "375/ cover frame 3",
+      "pass": true
+    },
+    {
+      "test": "375/ cover frame 4",
+      "pass": true
+    },
+    {
+      "test": "375/ cover frame 5",
+      "pass": true
+    },
+    {
+      "test": "375/ cover frame 6",
+      "pass": true
+    },
+    {
+      "test": "375/ cover frame 7",
+      "pass": true
+    },
+    {
+      "test": "375/ cover frame 8",
+      "pass": true
+    },
+    {
+      "test": "375/ picture audit",
+      "pass": true
+    },
+    {
+      "test": "375/about cover frame 0",
+      "pass": true
+    },
+    {
+      "test": "375/about cover frame 1",
+      "pass": true
+    },
+    {
+      "test": "375/about picture audit",
+      "pass": true
+    },
+    {
+      "test": "375/products picture audit",
+      "pass": true
+    },
+    {
+      "test": "375/quality picture audit",
+      "pass": true
+    },
+    {
+      "test": "375/markets picture audit",
+      "pass": true
+    },
+    {
+      "test": "375/news cover frame 0",
+      "pass": true
+    },
+    {
+      "test": "375/news picture audit",
+      "pass": true
+    },
+    {
+      "test": "375/brochure picture audit",
+      "pass": true
+    },
+    {
+      "test": "375/contact picture audit",
+      "pass": true
+    },
+    {
+      "test": "375 product detail image fills frame",
+      "pass": true
+    },
+    {
+      "test": "390/ cover frame 0",
+      "pass": true
+    },
+    {
+      "test": "390/ cover frame 1",
+      "pass": true
+    },
+    {
+      "test": "390/ cover frame 2",
+      "pass": true
+    },
+    {
+      "test": "390/ cover frame 3",
+      "pass": true
+    },
+    {
+      "test": "390/ cover frame 4",
+      "pass": true
+    },
+    {
+      "test": "390/ cover frame 5",
+      "pass": true
+    },
+    {
+      "test": "390/ cover frame 6",
+      "pass": true
+    },
+    {
+      "test": "390/ cover frame 7",
+      "pass": true
+    },
+    {
+      "test": "390/ cover frame 8",
+      "pass": true
+    },
+    {
+      "test": "390/ picture audit",
+      "pass": true
+    },
+    {
+      "test": "390/about cover frame 0",
+      "pass": true
+    },
+    {
+      "test": "390/about cover frame 1",
+      "pass": true
+    },
+    {
+      "test": "390/about picture audit",
+      "pass": true
+    },
+    {
+      "test": "390/products picture audit",
+      "pass": true
+    },
+    {
+      "test": "390/quality picture audit",
+      "pass": true
+    },
+    {
+      "test": "390/markets picture audit",
+      "pass": true
+    },
+    {
+      "test": "390/news cover frame 0",
+      "pass": true
+    },
+    {
+      "test": "390/news picture audit",
+      "pass": true
+    },
+    {
+      "test": "390/brochure picture audit",
+      "pass": true
+    },
+    {
+      "test": "390/contact picture audit",
+      "pass": true
+    },
+    {
+      "test": "390 product detail image fills frame",
+      "pass": true
+    },
+    {
+      "test": "768/ cover frame 0",
+      "pass": true
+    },
+    {
+      "test": "768/ cover frame 1",
+      "pass": true
+    },
+    {
+      "test": "768/ cover frame 2",
+      "pass": true
+    },
+    {
+      "test": "768/ cover frame 3",
+      "pass": true
+    },
+    {
+      "test": "768/ cover frame 4",
+      "pass": true
+    },
+    {
+      "test": "768/ cover frame 5",
+      "pass": true
+    },
+    {
+      "test": "768/ cover frame 6",
+      "pass": true
+    },
+    {
+      "test": "768/ cover frame 7",
+      "pass": true
+    },
+    {
+      "test": "768/ cover frame 8",
+      "pass": true
+    },
+    {
+      "test": "768/ picture audit",
+      "pass": true
+    },
+    {
+      "test": "768/about cover frame 0",
+      "pass": true
+    },
+    {
+      "test": "768/about cover frame 1",
+      "pass": true
+    },
+    {
+      "test": "768/about picture audit",
+      "pass": true
+    },
+    {
+      "test": "768/products picture audit",
+      "pass": true
+    },
+    {
+      "test": "768/quality picture audit",
+      "pass": true
+    },
+    {
+      "test": "768/markets picture audit",
+      "pass": true
+    },
+    {
+      "test": "768/news cover frame 0",
+      "pass": true
+    },
+    {
+      "test": "768/news picture audit",
+      "pass": true
+    },
+    {
+      "test": "768/brochure picture audit",
+      "pass": true
+    },
+    {
+      "test": "768/contact picture audit",
+      "pass": true
+    },
+    {
+      "test": "768 product detail image fills frame",
+      "pass": true
+    },
+    {
+      "test": "1024/ cover frame 0",
+      "pass": true
+    },
+    {
+      "test": "1024/ cover frame 1",
+      "pass": true
+    },
+    {
+      "test": "1024/ cover frame 2",
+      "pass": true
+    },
+    {
+      "test": "1024/ cover frame 3",
+      "pass": true
+    },
+    {
+      "test": "1024/ cover frame 4",
+      "pass": true
+    },
+    {
+      "test": "1024/ cover frame 5",
+      "pass": true
+    },
+    {
+      "test": "1024/ cover frame 6",
+      "pass": true
+    },
+    {
+      "test": "1024/ cover frame 7",
+      "pass": true
+    },
+    {
+      "test": "1024/ cover frame 8",
+      "pass": true
+    },
+    {
+      "test": "1024/ picture audit",
+      "pass": true
+    },
+    {
+      "test": "1024/about cover frame 0",
+      "pass": true
+    },
+    {
+      "test": "1024/about cover frame 1",
+      "pass": true
+    },
+    {
+      "test": "1024/about picture audit",
+      "pass": true
+    },
+    {
+      "test": "1024/products picture audit",
+      "pass": true
+    },
+    {
+      "test": "1024/quality picture audit",
+      "pass": true
+    },
+    {
+      "test": "1024/markets picture audit",
+      "pass": true
+    },
+    {
+      "test": "1024/news cover frame 0",
+      "pass": true
+    },
+    {
+      "test": "1024/news picture audit",
+      "pass": true
+    },
+    {
+      "test": "1024/brochure picture audit",
+      "pass": true
+    },
+    {
+      "test": "1024/contact picture audit",
+      "pass": true
+    },
+    {
+      "test": "1024 product detail image fills frame",
+      "pass": true
+    },
+    {
+      "test": "1440/ cover frame 0",
+      "pass": true
+    },
+    {
+      "test": "1440/ cover frame 1",
+      "pass": true
+    },
+    {
+      "test": "1440/ cover frame 2",
+      "pass": true
+    },
+    {
+      "test": "1440/ cover frame 3",
+      "pass": true
+    },
+    {
+      "test": "1440/ cover frame 4",
+      "pass": true
+    },
+    {
+      "test": "1440/ cover frame 5",
+      "pass": true
+    },
+    {
+      "test": "1440/ cover frame 6",
+      "pass": true
+    },
+    {
+      "test": "1440/ cover frame 7",
+      "pass": true
+    },
+    {
+      "test": "1440/ cover frame 8",
+      "pass": true
+    },
+    {
+      "test": "1440/ picture audit",
+      "pass": true
+    },
+    {
+      "test": "1440/about cover frame 0",
+      "pass": true
+    },
+    {
+      "test": "1440/about cover frame 1",
+      "pass": true
+    },
+    {
+      "test": "1440/about picture audit",
+      "pass": true
+    },
+    {
+      "test": "1440/products picture audit",
+      "pass": true
+    },
+    {
+      "test": "1440/quality picture audit",
+      "pass": true
+    },
+    {
+      "test": "1440/markets picture audit",
+      "pass": true
+    },
+    {
+      "test": "1440/news cover frame 0",
+      "pass": true
+    },
+    {
+      "test": "1440/news picture audit",
+      "pass": true
+    },
+    {
+      "test": "1440/brochure picture audit",
+      "pass": true
+    },
+    {
+      "test": "1440/contact picture audit",
+      "pass": true
+    },
+    {
+      "test": "1440 product detail image fills frame",
+      "pass": true
+    },
+    {
+      "test": "1920/ cover frame 0",
+      "pass": true
+    },
+    {
+      "test": "1920/ cover frame 1",
+      "pass": true
+    },
+    {
+      "test": "1920/ cover frame 2",
+      "pass": true
+    },
+    {
+      "test": "1920/ cover frame 3",
+      "pass": true
+    },
+    {
+      "test": "1920/ cover frame 4",
+      "pass": true
+    },
+    {
+      "test": "1920/ cover frame 5",
+      "pass": true
+    },
+    {
+      "test": "1920/ cover frame 6",
+      "pass": true
+    },
+    {
+      "test": "1920/ cover frame 7",
+      "pass": true
+    },
+    {
+      "test": "1920/ cover frame 8",
+      "pass": true
+    },
+    {
+      "test": "1920/ picture audit",
+      "pass": true
+    },
+    {
+      "test": "1920/about cover frame 0",
+      "pass": true
+    },
+    {
+      "test": "1920/about cover frame 1",
+      "pass": true
+    },
+    {
+      "test": "1920/about picture audit",
+      "pass": true
+    },
+    {
+      "test": "1920/products picture audit",
+      "pass": true
+    },
+    {
+      "test": "1920/quality picture audit",
+      "pass": true
+    },
+    {
+      "test": "1920/markets picture audit",
+      "pass": true
+    },
+    {
+      "test": "1920/news cover frame 0",
+      "pass": true
+    },
+    {
+      "test": "1920/news picture audit",
+      "pass": true
+    },
+    {
+      "test": "1920/brochure picture audit",
+      "pass": true
+    },
+    {
+      "test": "1920/contact picture audit",
+      "pass": true
+    },
+    {
+      "test": "1920 product detail image fills frame",
+      "pass": true
+    },
+    {
+      "test": "rendered Zalo QR scans",
+      "pass": true
+    },
+    {
+      "test": "no uncaught JavaScript errors",
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "picture_audit": [
+    {
+      "width": 375,
+      "route": "/",
+      "unfilled_frames": []
+    },
+    {
+      "width": 375,
+      "route": "/about",
+      "unfilled_frames": []
+    },
+    {
+      "width": 375,
+      "route": "/products",
+      "unfilled_frames": []
+    },
+    {
+      "width": 375,
+      "route": "/quality",
+      "unfilled_frames": []
+    },
+    {
+      "width": 375,
+      "route": "/markets",
+      "unfilled_frames": []
+    },
+    {
+      "width": 375,
+      "route": "/news",
+      "unfilled_frames": []
+    },
+    {
+      "width": 375,
+      "route": "/brochure",
+      "unfilled_frames": []
+    },
+    {
+      "width": 375,
+      "route": "/contact",
+      "unfilled_frames": []
+    },
+    {
+      "width": 390,
+      "route": "/",
+      "unfilled_frames": []
+    },
+    {
+      "width": 390,
+      "route": "/about",
+      "unfilled_frames": []
+    },
+    {
+      "width": 390,
+      "route": "/products",
+      "unfilled_frames": []
+    },
+    {
+      "width": 390,
+      "route": "/quality",
+      "unfilled_frames": []
+    },
+    {
+      "width": 390,
+      "route": "/markets",
+      "unfilled_frames": []
+    },
+    {
+      "width": 390,
+      "route": "/news",
+      "unfilled_frames": []
+    },
+    {
+      "width": 390,
+      "route": "/brochure",
+      "unfilled_frames": []
+    },
+    {
+      "width": 390,
+      "route": "/contact",
+      "unfilled_frames": []
+    },
+    {
+      "width": 768,
+      "route": "/",
+      "unfilled_frames": []
+    },
+    {
+      "width": 768,
+      "route": "/about",
+      "unfilled_frames": []
+    },
+    {
+      "width": 768,
+      "route": "/products",
+      "unfilled_frames": []
+    },
+    {
+      "width": 768,
+      "route": "/quality",
+      "unfilled_frames": []
+    },
+    {
+      "width": 768,
+      "route": "/markets",
+      "unfilled_frames": []
+    },
+    {
+      "width": 768,
+      "route": "/news",
+      "unfilled_frames": []
+    },
+    {
+      "width": 768,
+      "route": "/brochure",
+      "unfilled_frames": []
+    },
+    {
+      "width": 768,
+      "route": "/contact",
+      "unfilled_frames": []
+    },
+    {
+      "width": 1024,
+      "route": "/",
+      "unfilled_frames": []
+    },
+    {
+      "width": 1024,
+      "route": "/about",
+      "unfilled_frames": []
+    },
+    {
+      "width": 1024,
+      "route": "/products",
+      "unfilled_frames": []
+    },
+    {
+      "width": 1024,
+      "route": "/quality",
+      "unfilled_frames": []
+    },
+    {
+      "width": 1024,
+      "route": "/markets",
+      "unfilled_frames": []
+    },
+    {
+      "width": 1024,
+      "route": "/news",
+      "unfilled_frames": []
+    },
+    {
+      "width": 1024,
+      "route": "/brochure",
+      "unfilled_frames": []
+    },
+    {
+      "width": 1024,
+      "route": "/contact",
+      "unfilled_frames": []
+    },
+    {
+      "width": 1440,
+      "route": "/",
+      "unfilled_frames": []
+    },
+    {
+      "width": 1440,
+      "route": "/about",
+      "unfilled_frames": []
+    },
+    {
+      "width": 1440,
+      "route": "/products",
+      "unfilled_frames": []
+    },
+    {
+      "width": 1440,
+      "route": "/quality",
+      "unfilled_frames": []
+    },
+    {
+      "width": 1440,
+      "route": "/markets",
+      "unfilled_frames": []
+    },
+    {
+      "width": 1440,
+      "route": "/news",
+      "unfilled_frames": []
+    },
+    {
+      "width": 1440,
+      "route": "/brochure",
+      "unfilled_frames": []
+    },
+    {
+      "width": 1440,
+      "route": "/contact",
+      "unfilled_frames": []
+    },
+    {
+      "width": 1920,
+      "route": "/",
+      "unfilled_frames": []
+    },
+    {
+      "width": 1920,
+      "route": "/about",
+      "unfilled_frames": []
+    },
+    {
+      "width": 1920,
+      "route": "/products",
+      "unfilled_frames": []
+    },
+    {
+      "width": 1920,
+      "route": "/quality",
+      "unfilled_frames": []
+    },
+    {
+      "width": 1920,
+      "route": "/markets",
+      "unfilled_frames": []
+    },
+    {
+      "width": 1920,
+      "route": "/news",
+      "unfilled_frames": []
+    },
+    {
+      "width": 1920,
+      "route": "/brochure",
+      "unfilled_frames": []
+    },
+    {
+      "width": 1920,
+      "route": "/contact",
+      "unfilled_frames": []
+    }
+  ],
+  "whatsapp_qr": "Original still fails checksum validation; no direct QR URL guessed."
+}

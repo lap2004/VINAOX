@@ -50,6 +50,18 @@ img, picture {
   max-width: 100%;
 }
 
+/* Bound picture and image to the same definite frame, including grid stretch. */
+.cover-media-frame { position: relative; overflow: hidden; }
+.cover-media-frame > picture { position: absolute; inset: 0; width: 100%; height: 100%; }
+.cover-media-frame > picture > img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.home-production-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(24px, 4vw, 48px); align-items: stretch; }
+.home-production-image { min-height: 340px; }
+.home-production-image > picture > img { object-position: 50% 45%; }
+@media (max-width: 899px) {
+  .home-production-grid { grid-template-columns: minmax(0, 1fr); }
+  .home-production-image { min-height: 0; aspect-ratio: 16 / 10; }
+}
+
 svg {
   display: inline-block;
   vertical-align: middle;
@@ -3576,6 +3588,9 @@ h1, h2, h3, h4, h5, h6 {
 
 .floating-contact-menu {
   min-width: 244px;
+  max-width: calc(100vw - 32px);
+  max-height: calc(100dvh - 100px);
+  overflow-y: auto;
   background-color: var(--white);
   border: 1px solid var(--soft-border);
   border-radius: 14px;
@@ -3594,6 +3609,7 @@ h1, h2, h3, h4, h5, h6 {
   padding: 9px 12px;
   border-radius: 10px;
   font-size: 0.84rem;
+  font-family: inherit;
   font-weight: 600;
   color: var(--dark-chocolate-ink);
   background-color: transparent;

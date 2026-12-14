@@ -10,3 +10,24 @@
 .qr-overlay{position:fixed;inset:0;z-index:10000;background:#0009;display:grid;place-items:center;padding:16px}.qr-dialog{position:relative;max-width:440px;width:100%;max-height:90dvh;overflow:auto;border-radius:16px;background:white;padding:24px}.qr-close{position:absolute;right:8px;top:8px;cursor:pointer;background:white;color:#333;border:0;padding:8px}.qr-dialog .qr-card{border:0;box-shadow:none;padding:8px}
 .video-admin{display:grid;gap:20px}.video-admin article{border:1px solid #eadcce;border-radius:12px;padding:24px;background:white}.video-admin label{display:grid;gap:6px;margin:12px 0}.video-admin input:not([type=checkbox]),.video-admin textarea,.video-admin select{width:100%;padding:9px;border:1px solid #d1c7bd;border-radius:6px;font:inherit}.video-admin .admin-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 @media(max-width:767px){.motion-grid,.qr-grid,.video-admin .admin-fields{grid-template-columns:1fr}.motion-copy{padding:18px}}
+
+/* Display crops preserve original pixels and the quiet zone around each QR. */
+.qr-image-window{position:relative;aspect-ratio:1;width:100%;max-width:244px;margin:16px auto;overflow:hidden;background:#fff}
+.qr-image-window>img{display:block;width:100%;height:100%;max-width:none;max-height:none;margin:0;object-fit:contain}
+.contact-brand-icon{display:inline-block;width:20px;height:20px;min-width:20px;object-fit:contain;vertical-align:middle}
+.qr-card img.contact-brand-icon{width:20px;height:20px;max-width:20px;max-height:20px;margin:0;background:transparent;flex:0 0 20px}
+.qr-card h3{display:flex;align-items:center;justify-content:center;gap:8px;font-size:1.1rem;color:var(--forest-green)}
+.qr-contact-name{font-size:.9rem;line-height:1.5;margin-top:6px}
+.qr-scan-hint{font-size:.82rem;line-height:1.5;color:var(--color-muted)}
+.qr-dialog{max-width:360px;padding:28px 20px 20px;max-height:calc(100dvh - 32px);box-shadow:var(--shadow-lg)}
+.qr-dialog .qr-card{padding:4px 0}
+.qr-close{width:36px;height:36px;display:grid;place-items:center;border-radius:50%;z-index:1}
+.contact-channel-links{display:grid;gap:12px;margin-top:16px}
+.contact-channel-links .btn{display:flex;justify-content:center;gap:8px;width:100%;font-size:.85rem;min-height:44px;padding:9px 12px}
+.contact-channel-links small{display:block;font-size:.78rem;font-weight:500}
+.contact-existing-channel{padding-top:12px;border-top:1px solid var(--color-border)}
+.contact-existing-label{font-size:.76rem;line-height:1.5;color:var(--color-muted);margin-bottom:8px}
+.hotline-card h3{margin:4px 0 20px;color:var(--forest-green)}
+.hotline-card>a{display:flex;gap:12px;align-items:center;padding:14px 12px;border:1px solid var(--color-border);border-radius:10px;margin-top:12px;font-size:.85rem}
+.hotline-card strong{display:block;font-size:1rem;color:var(--forest-green)}
+.floating-contact-channels{display:contents}

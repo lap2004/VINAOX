@@ -88,7 +88,7 @@ export const About: React.FC = () => {
             </div>
 
             {/* Column 2: Authentic Facility Highlight Card */}
-            <div className="about-visual-card" data-testid="about-highlight-visual">
+            <div className="about-visual-card cover-media-frame" data-testid="about-highlight-visual">
               <picture>
                 {hv.imageFallback && <source srcSet={hv.image} type="image/webp" />}
                 <img
@@ -157,7 +157,7 @@ export const About: React.FC = () => {
               className="about-brochure-cover-link"
               aria-label={t('brochure.viewCta', 'View Brochure')}
             >
-              <div className="about-brochure-cover-frame">
+              <div className="about-brochure-cover-frame cover-media-frame">
                 <picture>
                   <source srcSet={BROCHURE_DOCUMENT.coverWebp} type="image/webp" />
                   <img

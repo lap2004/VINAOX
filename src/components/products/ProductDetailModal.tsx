@@ -260,7 +260,7 @@ export const ProductDetailModal: React.FC<ProductDetailModalProps> = ({
             }}
             className="product-modal-top-grid"
           >
-            <div
+            <div className="cover-media-frame"
               style={{
                 borderRadius: 'var(--radius-lg)',
                 overflow: 'hidden',

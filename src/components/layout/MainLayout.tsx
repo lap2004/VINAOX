@@ -1,14 +1,13 @@
 import { ContactQRButtons } from '../contact/ContactQR';
 import React, { useEffect, useState } from 'react';
 import { Outlet, useLocation } from 'react-router-dom';
-import { Phone, MessageCircle, FileText, X } from 'lucide-react';
+import { MessageCircle, FileText, X } from 'lucide-react';
 import { useLanguage, pickLocale } from '../../i18n/LanguageContext';
 import { Header } from './Header';
 import { Footer } from './Footer';
 import { QuoteModal } from '../ui/QuoteModal';
 import { type QuotationProduct } from '../contact/contactSchema';
 import { ScrollToTop } from '../ui/ScrollToTop';
-import { COMPANY_INFO } from '../../data/company';
 
 export interface MainLayoutContext {
   onOpenQuote: (product?: string | QuotationProduct) => void;
@@ -94,7 +93,7 @@ export const MainLayout: React.FC = () => {
               onClick={() => handleOpenQuote()}
               className="floating-menu-item floating-menu-quote"
             >
-              <FileText size={16} aria-hidden="true" />
+              <FileText size={20} aria-hidden="true" />
               <span>
                 {pickLocale(language, {
                   vi: 'Yêu Cầu Báo Giá B2B',
@@ -107,53 +106,6 @@ export const MainLayout: React.FC = () => {
 
             <ContactQRButtons floating />
 
-            <a
-              href={COMPANY_INFO.contacts.whatsapp}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="floating-menu-item"
-            >
-              <MessageCircle size={16} aria-hidden="true" />
-              <span>WhatsApp ({COMPANY_INFO.contacts.phoneDisplay})</span>
-            </a>
-
-            <a
-              href={COMPANY_INFO.contacts.zalo}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="floating-menu-item"
-            >
-              <span className="floating-zalo-mark" aria-hidden="true">
-                Zalo
-              </span>
-              <span>Zalo Official ({COMPANY_INFO.contacts.phoneDisplay})</span>
-            </a>
-
-            <a href={`tel:${COMPANY_INFO.contacts.hotline}`} className="floating-menu-item">
-              <Phone size={16} aria-hidden="true" />
-              <span>
-                {pickLocale(language, {
-                  vi: 'Hotline: ',
-                  en: 'Call: ',
-                  ko: '전화: ',
-                  'zh-CN': '热线: ',
-                }) + COMPANY_INFO.contacts.phoneDisplay}
-              </span>
-            </a>
-
-            {COMPANY_INFO.contacts.secondaryPhoneDisplay && (
-              <a href={`tel:${COMPANY_INFO.contacts.secondaryHotline}`} className="floating-menu-item">
-                <Phone size={16} aria-hidden="true" />
-                <span>
-                  {pickLocale(language, {
-                    vi: 'Chị Thảo: ',
-                    en: 'Ms. Thao: ',
-                    ko: 'Thu Thao: ',
-                    'zh-CN': 'Thu Thao: ',
-                  }) + COMPANY_INFO.contacts.secondaryPhoneDisplay}
-                </span>
-              </a>
-            )}
           </div>
         )}
 

@@ -147,7 +147,7 @@ export const PressMedia: React.FC = () => {
             </div>
 
             {/* Featured Image */}
-            <div
+            <div className="cover-media-frame"
               style={{
                 borderRadius: 'var(--radius-lg)',
                 overflow: 'hidden',

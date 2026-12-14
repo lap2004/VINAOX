@@ -431,7 +431,7 @@ export const Home: React.FC = () => {
                         boxShadow: 'var(--shadow-xs)',
                       }}
                     >
-                      <div style={{ aspectRatio: '16 / 10', overflow: 'hidden', backgroundColor: '#FAF4EB' }}>
+                      <div className="cover-media-frame" style={{ aspectRatio: '16 / 10', overflow: 'hidden', backgroundColor: '#FAF4EB' }}>
                         <picture style={{ display: 'block', width: '100%', height: '100%' }}>
                           <source srcSet={card.image} type="image/webp" />
                           <img
@@ -564,7 +564,7 @@ export const Home: React.FC = () => {
                             overflow: 'hidden',
                           }}
                         >
-                          <div style={{ aspectRatio: '16 / 10', overflow: 'hidden', backgroundColor: '#FAF4EB' }}>
+                          <div className="cover-media-frame" style={{ aspectRatio: '16 / 10', overflow: 'hidden', backgroundColor: '#FAF4EB' }}>
                             <picture>
                               <source srcSet={line.image} type="image/webp" />
                               <img
@@ -717,14 +717,7 @@ export const Home: React.FC = () => {
             style={{ padding: 'clamp(38px, 4.5vw, 54px) 0' }}
           >
             <div className="container">
-              <div
-                style={{
-                  display: 'grid',
-                  gridTemplateColumns: 'repeat(auto-fit, minmax(290px, 1fr))',
-                  gap: 'clamp(24px, 4vw, 48px)',
-                  alignItems: 'center',
-                }}
-              >
+              <div className="home-production-grid">
                 <div>
                   <span
                     className="section-label"
@@ -782,12 +775,12 @@ export const Home: React.FC = () => {
                 </div>
 
                 <div
+                  className="cover-media-frame home-production-image"
                   style={{
                     borderRadius: '18px',
                     overflow: 'hidden',
                     border: '1px solid rgba(255,255,255,0.16)',
                     boxShadow: 'var(--shadow-lg)',
-                    aspectRatio: '16 / 10',
                     backgroundColor: '#2A1A12',
                   }}
                 >
