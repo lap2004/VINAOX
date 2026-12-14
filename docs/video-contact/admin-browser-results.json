@@ -1,0 +1,14 @@
+{
+  "pass": true,
+  "environment": "local mock CMS",
+  "checks": [
+    "login",
+    "video load",
+    "create",
+    "delete",
+    "save and publish",
+    "reload persistence",
+    "QR editor load"
+  ],
+  "errors": []
+}

@@ -24,6 +24,7 @@ export const AdminLayout: React.FC = () => {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
   const navItems = [
+    { to: '/admin/videos', label: 'Video', icon: Image },
     { to: '/admin/dashboard', label: 'Tổng quan', icon: LayoutDashboard },
     { to: '/admin/homepage', label: 'Quản lý trang chủ', icon: Home },
     { to: '/admin/about', label: 'Về chúng tôi', icon: Info },

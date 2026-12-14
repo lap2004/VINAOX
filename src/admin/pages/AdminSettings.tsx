@@ -1,3 +1,5 @@
+import { ContactQREditor } from '../components/ContactQREditor';
+import { ContactQRSettings } from '../../shared/schemas/settingsSchema';
 import React, { useState, useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
 import { 
@@ -19,6 +21,7 @@ import { MediaPicker } from '../components/MediaPicker';
 import { getGoogleMapsDirectionsUrl, getGoogleMapsEmbedUrl, getGoogleMapsSearchUrl } from '../../data/company';
 
 interface CompanySettings {
+  contact_qr?: Partial<Record<'whatsapp' | 'zalo', ContactQRSettings>>;
   company_name_vi: string;
   company_name_en: string;
   tax_id: string;
@@ -520,6 +523,8 @@ export const AdminSettings: React.FC = () => {
               />
             </div>
           </div>
+
+          <ContactQREditor value={companyData.contact_qr || {}} onChange={value => setCompanyData(prev => ({ ...prev, contact_qr: value }))} />
 
           <div
             style={{

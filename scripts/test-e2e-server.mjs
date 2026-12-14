@@ -10,6 +10,7 @@ import newsHandler from '../api/admin/news.mjs';
 import productsHandler from '../api/admin/products.mjs';
 import mediaHandler from '../api/admin/media.mjs';
 import settingsHandler from '../api/admin/settings.mjs';
+import publishHandler from '../api/admin/publish.mjs';
 
 const PORT = Number(process.env.E2E_PORT || 4174);
 const TEST_PASS = process.env.E2E_ADMIN_PASS || 'VinaxoE2ETest_2026!';
@@ -191,7 +192,8 @@ async function startServer() {
         '/api/admin/news': newsHandler,
         '/api/admin/products': productsHandler,
         '/api/admin/media': mediaHandler,
-        '/api/admin/settings': settingsHandler
+        '/api/admin/settings': settingsHandler,
+        '/api/admin/publish': publishHandler
       };
 
       const fn = apiHandlers[pathname];

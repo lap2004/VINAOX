@@ -1,3 +1,4 @@
+import { ContactQRSection } from '../components/contact/ContactQR';
 import React, { useEffect, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import {
@@ -1141,6 +1142,7 @@ export const Contact: React.FC = () => {
             </div>
           </div>
         </section>
+        <ContactQRSection />
       </main>
     </div>
   );

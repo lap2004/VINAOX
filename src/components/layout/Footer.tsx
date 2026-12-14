@@ -1,3 +1,4 @@
+import { ContactQRButtons } from '../contact/ContactQR';
 import React from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { MapPin, Phone, Mail, Globe } from 'lucide-react';
@@ -309,6 +310,8 @@ export const Footer: React.FC<FooterProps> = () => {
           </div>
         </div>
       </div>
+
+      <div className="container" style={{ paddingBottom: 24 }}><ContactQRButtons /></div>
 
       {/* Full-Width Mango-Orange Copyright Strip — Single canonical legal entity name */}
       <div className="footer-bottom-strip">

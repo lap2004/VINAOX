@@ -1,3 +1,4 @@
+import { VideoSection } from '../components/media/VideoSection';
 import React, { useMemo, useState } from 'react';
 import { Link, useOutletContext } from 'react-router-dom';
 import {
@@ -1107,7 +1108,7 @@ export const Home: React.FC = () => {
 
   return (
     <div className="page-home">
-      <main id="main-content">{orderedSections.map(renderSection)}</main>
+      <main id="main-content">{orderedSections.map(section => <React.Fragment key={section}>{section === (orderedSections.includes('news') ? 'news' : 'closingCta') && <VideoSection />}{renderSection(section)}</React.Fragment>)}{!orderedSections.includes('news') && !orderedSections.includes('closingCta') && <VideoSection />}</main>
 
       <ProductDetailModal
         product={selectedProduct}

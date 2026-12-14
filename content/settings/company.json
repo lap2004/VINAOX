@@ -22,5 +22,35 @@
   "sales_email": "thaovinaxo89@gmail.com",
   "website": "https://www.vinaxo.net/",
   "whatsapp": "https://wa.me/84984815016",
-  "zalo": "https://zalo.me/0984815016"
+  "zalo": "https://zalo.me/0984815016",
+  "contact_qr": {
+    "whatsapp": {
+      "image": "/uploads/contact/whatsapp-jenny.jpg",
+      "name": "JENNY VINAXO",
+      "url": "",
+      "verified": false,
+      "enabled": true,
+      "crop": {
+        "x": 260,
+        "y": 920,
+        "size": 605,
+        "width": 1125,
+        "height": 2436
+      }
+    },
+    "zalo": {
+      "image": "/uploads/contact/zalo-thao.jpg",
+      "name": "Thảo Trái Cây Sấy Dẻo Xuất Khẩu",
+      "url": "https://zaloapp.com/qr/p/wx4tz2gh63v5",
+      "verified": true,
+      "enabled": true,
+      "crop": {
+        "x": 230,
+        "y": 560,
+        "size": 800,
+        "width": 1260,
+        "height": 1920
+      }
+    }
+  }
 }

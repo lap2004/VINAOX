@@ -1,5 +1,52 @@
 // Auto-generated standalone ESM bundle from server/admin/*.ts via scripts/build-api.mjs
 
+// src/shared/schemas/videoSchema.ts
+function youtubeId(value) {
+  try {
+    const url = new URL(value);
+    if (url.protocol !== "https:") return null;
+    const host = url.hostname.replace(/^www\./, "");
+    const id = host === "youtu.be" ? url.pathname.slice(1) : ["youtube.com", "youtube-nocookie.com", "m.youtube.com"].includes(host) ? url.searchParams.get("v") || url.pathname.match(/^\/(?:embed|shorts)\/([^/]+)$/)?.[1] : null;
+    return id && /^[\w-]{11}$/.test(id) ? id : null;
+  } catch {
+    return null;
+  }
+}
+function safeMediaUrl(value) {
+  if (typeof value !== "string" || !value || /[\\\s<>]/.test(value)) return false;
+  if (value.startsWith("/") && !value.startsWith("//") && !value.includes("..")) return true;
+  try {
+    return new URL(value).protocol === "https:";
+  } catch {
+    return false;
+  }
+}
+function validateVideos(input) {
+  const errors = [];
+  const raw = input?.videos;
+  const videos = [];
+  if (!Array.isArray(raw) || raw.length > 100) return { valid: false, errors: ["Danh s\xE1ch video kh\xF4ng h\u1EE3p l\u1EC7 (t\u1ED1i \u0111a 100)."], data: { videos } };
+  const ids = /* @__PURE__ */ new Set();
+  raw.forEach((v, i) => {
+    if (!v || typeof v !== "object") {
+      errors.push(`Video ${i + 1} kh\xF4ng h\u1EE3p l\u1EC7.`);
+      return;
+    }
+    const text = (value) => Object.fromEntries(["vi", "en", "ko", "zh"].map((k) => [k, typeof value?.[k] === "string" ? value[k].trim().slice(0, 2e3) : ""]));
+    const title = text(v.title);
+    if (!/^[\w-]{1,100}$/.test(v.id) || ids.has(v.id)) errors.push(`Video ${i + 1}: ID kh\xF4ng h\u1EE3p l\u1EC7 ho\u1EB7c tr\xF9ng.`);
+    ids.add(v.id);
+    if (!title.vi || !title.en) errors.push(`Video ${i + 1}: c\u1EA7n ti\xEAu \u0111\u1EC1 VI v\xE0 EN.`);
+    if (v.type !== "youtube" && v.type !== "file") errors.push(`Video ${i + 1}: lo\u1EA1i kh\xF4ng h\u1EE3p l\u1EC7.`);
+    if (v.type === "youtube" ? !youtubeId(v.url) : !safeMediaUrl(v.url) || !/\.mp4$/i.test(v.url)) errors.push(`Video ${i + 1}: URL kh\xF4ng h\u1EE3p l\u1EC7.`);
+    if (v.thumbnail && !safeMediaUrl(v.thumbnail)) errors.push(`Video ${i + 1}: thumbnail kh\xF4ng h\u1EE3p l\u1EC7.`);
+    if (!Number.isInteger(v.start) || v.start < 0 || v.start > 86400) errors.push(`Video ${i + 1}: th\u1EDDi \u0111i\u1EC3m ph\xE1t kh\xF4ng h\u1EE3p l\u1EC7.`);
+    if (!Number.isFinite(v.sortOrder)) errors.push(`Video ${i + 1}: th\u1EE9 t\u1EF1 kh\xF4ng h\u1EE3p l\u1EC7.`);
+    videos.push({ id: v.id, type: v.type, url: v.url, title, description: text(v.description), thumbnail: v.thumbnail || "", start: v.start, sortOrder: v.sortOrder, visible: v.visible !== false });
+  });
+  return { valid: !errors.length, errors, data: { videos } };
+}
+
 // server/lib/auth.ts
 import crypto from "crypto";
 var SESSION_COOKIE_NAME = "vinaxo_admin_session";
@@ -587,6 +634,31 @@ function validateCompanySettings(input) {
       errors.push(`Kh\xF4ng \u0111\u01B0\u1EE3c ph\xE9p l\u01B0u tr\u01B0\u1EDDng nh\u1EA1y c\u1EA3m (${forbidden}) trong c\u1EA5u h\xECnh c\xF4ng khai.`);
     }
   }
+  const contact_qr = {};
+  for (const channel of ["whatsapp", "zalo"]) {
+    const q = raw.contact_qr?.[channel];
+    if (!q) continue;
+    const image = typeof q.image === "string" ? q.image.trim() : "";
+    const name = typeof q.name === "string" ? q.name.trim().slice(0, 200) : "";
+    const url = typeof q.url === "string" ? q.url.trim() : "";
+    if (image && !safeMediaUrl(image)) errors.push(`QR ${channel}: invalid image URL.`);
+    let validLink = !url;
+    try {
+      const parsed = new URL(url);
+      const hosts = channel === "whatsapp" ? ["wa.me", "api.whatsapp.com", "chat.whatsapp.com", "www.whatsapp.com"] : ["zalo.me", "zaloapp.com", "www.zaloapp.com"];
+      validLink = ["http:", "https:"].includes(parsed.protocol) && hosts.includes(parsed.hostname) && !parsed.username && !parsed.password;
+    } catch {
+    }
+    if (!validLink || q.verified === true && !url) errors.push(`QR ${channel}: invalid contact URL.`);
+    if (q.enabled === true && (!image || !name)) errors.push(`QR ${channel}: image and contact name required.`);
+    let crop;
+    if (q.crop) {
+      const c = q.crop;
+      if (![c.x, c.y, c.size, c.width, c.height].every(Number.isFinite) || c.x < 0 || c.y < 0 || c.size <= 0 || c.width <= 0 || c.height <= 0 || c.x + c.size > c.width || c.y + c.size > c.height) errors.push(`QR ${channel}: invalid crop.`);
+      else crop = { x: c.x, y: c.y, size: c.size, width: c.width, height: c.height };
+    }
+    contact_qr[channel] = { image, name, url, verified: q.verified === true, enabled: q.enabled === true, ...crop ? { crop } : {} };
+  }
   const company_name_vi = typeof raw.company_name_vi === "string" && raw.company_name_vi.trim() ? raw.company_name_vi.trim() : "C\xD4NG TY TNHH VINAXO";
   const company_name_en = typeof raw.company_name_en === "string" && raw.company_name_en.trim() ? sanitizeEnglishCompanyName(raw.company_name_en) : "VINAXO COMPANY LIMITED";
   const tax_id = typeof raw.tax_id === "string" && raw.tax_id.trim() ? raw.tax_id.trim() : "1201611681";
@@ -642,6 +714,7 @@ function validateCompanySettings(input) {
     valid: errors.length === 0,
     errors,
     data: {
+      contact_qr,
       company_name_vi,
       company_name_en,
       tax_id,
@@ -1552,7 +1625,7 @@ var settings_default = wrapHandler(async (req, res) => {
     return res.status(401).json({ error: "Y\xEAu c\u1EA7u \u0111\u0103ng nh\u1EADp qu\u1EA3n tr\u1ECB." });
   }
   const rawSection = req.query?.section;
-  const section = rawSection === "brochure" ? "brochure" : rawSection === "about" ? "about" : rawSection === "homepage" ? "homepage" : "company";
+  const section = rawSection === "videos" ? "videos" : rawSection === "brochure" ? "brochure" : rawSection === "about" ? "about" : rawSection === "homepage" ? "homepage" : "company";
   const filePath = `content/settings/${section}.json`;
   const useGitHub = hasGitHubToken();
   if (req.method === "GET") {
@@ -1588,7 +1661,11 @@ var settings_default = wrapHandler(async (req, res) => {
     const incomingData = stripUnsafeKeys(rawBody);
     let validatedData = incomingData;
     let commitMessage = `cms(settings): update ${section} settings`;
-    if (section === "brochure") {
+    if (section === "videos") {
+      const v = validateVideos(incomingData);
+      if (!v.valid) return res.status(400).json({ error: v.errors.join("; ") });
+      validatedData = v.data;
+    } else if (section === "brochure") {
       const v = validateBrochureSettings(incomingData);
       if (!v.valid) {
         return res.status(400).json({ error: `D\u1EEF li\u1EC7u c\u1EA5u h\xECnh Brochure kh\xF4ng h\u1EE3p l\u1EC7: ${v.errors.join("; ")}` });

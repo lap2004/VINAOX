@@ -1,3 +1,4 @@
+import { VideoSection } from '../components/media/VideoSection';
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ExternalLink, MessageSquareQuote, Mail, ArrowRight } from 'lucide-react';
@@ -57,6 +58,7 @@ export const PressMedia: React.FC = () => {
         })}
       />
 
+      <VideoSection />
       {/* ======================================================================
           FEATURED PRESS ARTICLE
           ====================================================================== */}

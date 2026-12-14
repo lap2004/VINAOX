@@ -19,6 +19,8 @@ const Contact = lazy(() => import('./pages/Contact'));
 const Brochure = lazy(() => import('./pages/Brochure'));
 const NotFound = lazy(() => import('./pages/NotFound'));
 
+const AdminVideos = lazy(() => import('./admin/pages/AdminVideos'));
+
 // Admin pages - Lazy loaded
 const AdminLogin = lazy(() => import('./admin/pages/AdminLogin'));
 const AdminDashboard = lazy(() => import('./admin/pages/AdminDashboard'));
@@ -90,6 +92,7 @@ export const App: React.FC = () => {
         <Route path="/admin" element={<AdminProtectedRoute />}>
           <Route element={<AdminLayout />}>
             <Route index element={<Navigate to="/admin/dashboard" replace />} />
+            <Route path="videos" element={<Suspense fallback={<PageLoader />}><AdminVideos /></Suspense>} />
             <Route
               path="dashboard"
               element={

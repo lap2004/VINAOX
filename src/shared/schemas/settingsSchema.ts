@@ -1,7 +1,18 @@
+import { safeMediaUrl } from './videoSchema.js';
 import { isValidUrl } from './newsSchema.js';
 import { normalizeExternalWebsiteUrl } from '../../config/siteConfig.js';
 
+export interface ContactQRSettings {
+  crop?: { x: number; y: number; size: number; width: number; height: number };
+  image: string;
+  name: string;
+  url: string;
+  verified: boolean;
+  enabled: boolean;
+}
+
 export interface CompanySettings {
+  contact_qr?: Partial<Record<'whatsapp' | 'zalo', ContactQRSettings>>;
   company_name_vi: string;
   company_name_en: string;
   tax_id: string;
@@ -61,6 +72,31 @@ export function validateCompanySettings(input: unknown): { valid: boolean; error
     if (Object.prototype.hasOwnProperty.call(raw, forbidden)) {
       errors.push(`Không được phép lưu trường nhạy cảm (${forbidden}) trong cấu hình công khai.`);
     }
+  }
+
+  const contact_qr: CompanySettings['contact_qr'] = {};
+  for (const channel of ['whatsapp', 'zalo'] as const) {
+    const q = raw.contact_qr?.[channel];
+    if (!q) continue;
+    const image = typeof q.image === 'string' ? q.image.trim() : '';
+    const name = typeof q.name === 'string' ? q.name.trim().slice(0, 200) : '';
+    const url = typeof q.url === 'string' ? q.url.trim() : '';
+    if (image && !safeMediaUrl(image)) errors.push(`QR ${channel}: invalid image URL.`);
+    let validLink = !url;
+    try {
+      const parsed = new URL(url);
+      const hosts = channel === 'whatsapp' ? ['wa.me', 'api.whatsapp.com', 'chat.whatsapp.com', 'www.whatsapp.com'] : ['zalo.me', 'zaloapp.com', 'www.zaloapp.com'];
+      validLink = ['http:', 'https:'].includes(parsed.protocol) && hosts.includes(parsed.hostname) && !parsed.username && !parsed.password;
+    } catch {}
+    if (!validLink || (q.verified === true && !url)) errors.push(`QR ${channel}: invalid contact URL.`);
+    if (q.enabled === true && (!image || !name)) errors.push(`QR ${channel}: image and contact name required.`);
+    let crop: ContactQRSettings['crop'];
+    if (q.crop) {
+      const c = q.crop;
+      if (![c.x, c.y, c.size, c.width, c.height].every(Number.isFinite) || c.x < 0 || c.y < 0 || c.size <= 0 || c.width <= 0 || c.height <= 0 || c.x + c.size > c.width || c.y + c.size > c.height) errors.push(`QR ${channel}: invalid crop.`);
+      else crop = { x: c.x, y: c.y, size: c.size, width: c.width, height: c.height };
+    }
+    contact_qr[channel] = { image, name, url, verified: q.verified === true, enabled: q.enabled === true, ...(crop ? { crop } : {}) };
   }
 
   const company_name_vi = typeof raw.company_name_vi === 'string' && raw.company_name_vi.trim()
@@ -143,6 +179,7 @@ export function validateCompanySettings(input: unknown): { valid: boolean; error
     valid: errors.length === 0,
     errors,
     data: {
+      contact_qr,
       company_name_vi,
       company_name_en,
       tax_id,

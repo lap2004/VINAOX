@@ -1,0 +1,174 @@
+{
+  "base": "http://127.0.0.1:4173",
+  "results": [
+    {
+      "test": "vi: four video cards",
+      "pass": true
+    },
+    {
+      "test": "vi: localized heading",
+      "pass": true
+    },
+    {
+      "test": "vi: no player before click",
+      "pass": true
+    },
+    {
+      "test": "vi: before news",
+      "pass": true
+    },
+    {
+      "test": "en: four video cards",
+      "pass": true
+    },
+    {
+      "test": "en: localized heading",
+      "pass": true
+    },
+    {
+      "test": "en: no player before click",
+      "pass": true
+    },
+    {
+      "test": "en: before news",
+      "pass": true
+    },
+    {
+      "test": "ko: four video cards",
+      "pass": true
+    },
+    {
+      "test": "ko: localized heading",
+      "pass": true
+    },
+    {
+      "test": "ko: no player before click",
+      "pass": true
+    },
+    {
+      "test": "ko: before news",
+      "pass": true
+    },
+    {
+      "test": "zh-CN: four video cards",
+      "pass": true
+    },
+    {
+      "test": "zh-CN: localized heading",
+      "pass": true
+    },
+    {
+      "test": "zh-CN: no player before click",
+      "pass": true
+    },
+    {
+      "test": "zh-CN: before news",
+      "pass": true
+    },
+    {
+      "test": "desktop: two video columns",
+      "pass": true
+    },
+    {
+      "test": "YouTube privacy player starts at 317 seconds",
+      "pass": true
+    },
+    {
+      "test": "MP4 1: decoded and playing",
+      "pass": true
+    },
+    {
+      "test": "MP4 2: decoded and playing",
+      "pass": true
+    },
+    {
+      "test": "1440: two contact QR cards",
+      "pass": true
+    },
+    {
+      "test": "1440: no horizontal overflow",
+      "pass": true
+    },
+    {
+      "test": "1440: WhatsApp modal",
+      "pass": true
+    },
+    {
+      "test": "WhatsApp: no unverified direct link",
+      "pass": true
+    },
+    {
+      "test": "1440: modal closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "1440: Zalo modal",
+      "pass": true
+    },
+    {
+      "test": "Zalo: verified QR URL",
+      "pass": true
+    },
+    {
+      "test": "1440: modal closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "1440: news video list",
+      "pass": true
+    },
+    {
+      "test": "1440: floating hub opens QR",
+      "pass": true
+    },
+    {
+      "test": "390: two contact QR cards",
+      "pass": true
+    },
+    {
+      "test": "390: no horizontal overflow",
+      "pass": true
+    },
+    {
+      "test": "390: WhatsApp modal",
+      "pass": true
+    },
+    {
+      "test": "WhatsApp: no unverified direct link",
+      "pass": true
+    },
+    {
+      "test": "390: modal closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "390: Zalo modal",
+      "pass": true
+    },
+    {
+      "test": "Zalo: verified QR URL",
+      "pass": true
+    },
+    {
+      "test": "390: modal closes and restores focus",
+      "pass": true
+    },
+    {
+      "test": "390: news video list",
+      "pass": true
+    },
+    {
+      "test": "mobile: video cards stack",
+      "pass": true
+    },
+    {
+      "test": "390: floating hub opens QR",
+      "pass": true
+    },
+    {
+      "test": "no uncaught browser errors",
+      "pass": true
+    }
+  ],
+  "errors": []
+}

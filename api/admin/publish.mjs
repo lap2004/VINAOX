@@ -507,8 +507,9 @@ async function getCommitDeployStatus(commitSha) {
 // server/admin/publish.ts
 import fs from "fs";
 import path from "path";
-var ALLOWED_MODULES = ["news", "products", "about", "homepage", "certificates", "media", "brochure", "company", "all"];
+var ALLOWED_MODULES = ["videos", "news", "products", "about", "homepage", "certificates", "media", "brochure", "company", "all"];
 var MODULE_LABELS = {
+  videos: "Video",
   news: "Tin t\u1EE9c & B\xE1o ch\xED",
   products: "S\u1EA3n ph\u1EA9m nhi\u1EC7t \u0111\u1EDBi",
   about: "Trang V\u1EC1 ch\xFAng t\xF4i",

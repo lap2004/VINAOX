@@ -1,0 +1,88 @@
+{
+  "videos": [
+    {
+      "id": "youtube-tGo8_eb2acg",
+      "type": "youtube",
+      "url": "https://www.youtube.com/watch?v=tGo8_eb2acg",
+      "title": {
+        "vi": "Phụ nữ Đồng Tháp đưa trái cây sấy dẻo ra thế giới | MIỀN TÂY HÔM NAY – TRƯA 17/9/2025",
+        "en": "Dong Thap women bring soft-dried fruit to the world",
+        "ko": "동탑 여성, 반건조 과일을 세계로",
+        "zh": "同塔女性将软干水果推向世界"
+      },
+      "description": {
+        "vi": "VTV10 - Đài Truyền hình Việt Nam",
+        "en": "VTV10 - Đài Truyền hình Việt Nam",
+        "ko": "VTV10 - Đài Truyền hình Việt Nam",
+        "zh": "VTV10 - Đài Truyền hình Việt Nam"
+      },
+      "thumbnail": "/videos/tGo8_eb2acg.jpg",
+      "start": 317,
+      "sortOrder": 0,
+      "visible": true
+    },
+    {
+      "id": "youtube-1hRfoNuwge4",
+      "type": "youtube",
+      "url": "https://www.youtube.com/watch?v=1hRfoNuwge4",
+      "title": {
+        "vi": "Phụ nữ Đồng Tháp mang trái cây sấy dẻo ra thế giới | THDT",
+        "en": "Dong Thap women bring soft-dried fruit to the world",
+        "ko": "동탑 여성, 반건조 과일을 세계로",
+        "zh": "同塔女性将软干水果推向世界"
+      },
+      "description": {
+        "vi": "Truyền Hình Đồng Tháp",
+        "en": "Truyền Hình Đồng Tháp",
+        "ko": "Truyền Hình Đồng Tháp",
+        "zh": "Truyền Hình Đồng Tháp"
+      },
+      "thumbnail": "/videos/1hRfoNuwge4.jpg",
+      "start": 0,
+      "sortOrder": 1,
+      "visible": true
+    },
+    {
+      "id": "vinaxo-video",
+      "type": "file",
+      "url": "/videos/vinaxo-video.mp4",
+      "title": {
+        "vi": "Hoàng Thị Thu Thảo – Người chắp cánh cho trái cây Việt bay sang trời Tây",
+        "en": "Hoang Thi Thu Thao – Bringing Vietnamese fruit to the West",
+        "ko": "호앙 티 투 타오 – 베트남 과일을 서방 시장으로",
+        "zh": "黄氏秋草——助力越南水果走向西方"
+      },
+      "description": {
+        "vi": "",
+        "en": "",
+        "ko": "",
+        "zh": ""
+      },
+      "thumbnail": "/videos/vinaxo-video.jpg",
+      "start": 0,
+      "sortOrder": 2,
+      "visible": true
+    },
+    {
+      "id": "vinaxo-video1",
+      "type": "file",
+      "url": "/videos/vinaxo-video1.mp4",
+      "title": {
+        "vi": "Nông thôn ngày nay",
+        "en": "Rural Life Today",
+        "ko": "오늘의 농촌",
+        "zh": "今日农村"
+      },
+      "description": {
+        "vi": "",
+        "en": "",
+        "ko": "",
+        "zh": ""
+      },
+      "thumbnail": "/videos/vinaxo-video1.jpg",
+      "start": 0,
+      "sortOrder": 3,
+      "visible": true
+    }
+  ]
+}

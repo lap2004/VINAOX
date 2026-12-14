@@ -1,0 +1,61 @@
+{
+  "environment": "isolated local GitHub mock",
+  "results": [
+    {
+      "test": "load four persisted videos",
+      "pass": true
+    },
+    {
+      "test": "create video",
+      "pass": true
+    },
+    {
+      "test": "edit title/start/order/visibility",
+      "pass": true
+    },
+    {
+      "test": "reject unsafe video URL",
+      "pass": true
+    },
+    {
+      "test": "reject invalid video start",
+      "pass": true
+    },
+    {
+      "test": "delete video",
+      "pass": true
+    },
+    {
+      "test": "publish videos through existing CMS",
+      "pass": true
+    },
+    {
+      "test": "edit QR contact settings",
+      "pass": true
+    },
+    {
+      "test": "QR settings survive reload",
+      "pass": true
+    },
+    {
+      "test": "reject mismatched contact domain",
+      "pass": true
+    },
+    {
+      "test": "restore QR settings in mock repository",
+      "pass": true
+    },
+    {
+      "test": "publish QR company module",
+      "pass": true
+    },
+    {
+      "test": "unauthenticated write blocked",
+      "pass": true
+    },
+    {
+      "test": "changes stored through Git CMS",
+      "pass": true
+    }
+  ]
+}

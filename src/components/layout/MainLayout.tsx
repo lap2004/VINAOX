@@ -1,3 +1,4 @@
+import { ContactQRButtons } from '../contact/ContactQR';
 import React, { useEffect, useState } from 'react';
 import { Outlet, useLocation } from 'react-router-dom';
 import { Phone, MessageCircle, FileText, X } from 'lucide-react';
@@ -103,6 +104,8 @@ export const MainLayout: React.FC = () => {
                 })}
               </span>
             </button>
+
+            <ContactQRButtons floating />
 
             <a
               href={COMPANY_INFO.contacts.whatsapp}

@@ -1,3 +1,4 @@
+import { validateVideos } from '../../src/shared/schemas/videoSchema.js';
 import { getAuthenticatedUser } from '../lib/auth.js';
 import {
   getClientIp,
@@ -32,7 +33,7 @@ export default wrapHandler(async (req: any, res: any) => {
 
   const rawSection = req.query?.section;
   const section =
-    rawSection === 'brochure'
+    rawSection === 'videos' ? 'videos' : rawSection === 'brochure'
       ? 'brochure'
       : rawSection === 'about'
         ? 'about'
@@ -81,7 +82,11 @@ export default wrapHandler(async (req: any, res: any) => {
     let validatedData: any = incomingData;
     let commitMessage = `cms(settings): update ${section} settings`;
 
-    if (section === 'brochure') {
+    if (section === 'videos') {
+      const v = validateVideos(incomingData);
+      if (!v.valid) return res.status(400).json({ error: v.errors.join('; ') });
+      validatedData = v.data;
+    } else if (section === 'brochure') {
       const v = validateBrochureSettings(incomingData);
       if (!v.valid) {
         return res.status(400).json({ error: `Dữ liệu cấu hình Brochure không hợp lệ: ${v.errors.join('; ')}` });
