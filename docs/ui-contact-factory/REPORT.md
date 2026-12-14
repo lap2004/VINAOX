@@ -10,6 +10,7 @@
 - Local WhatsApp/Zalo brand SVGs use consistent 20px boxes; branded glyphs sourced from Simple Icons. Dialogs are at most 360px wide, have equal square QR presentation, and close with X, Escape or outside click. Keyboard focus returns to the original control.
 - Contact page, Footer and floating hub share `src/data/contactChannels.ts`; numbers and links still come from existing Company CMS JSON/COMPANY_INFO. No contact content or images were changed.
 - New UI labels cover VI, EN, KO and ZH.
+- Removed unused imports/constants in Admin API handlers flagged by Vercel's TypeScript check; strict server unused-symbol checking also passes. No handler behavior changed.
 
 ## Validation before deployment
 
@@ -39,6 +40,7 @@ Screenshots are under `local/`; production browser evidence will be stored separ
 - `src/components/products/ProductDetailModal.tsx`
 - `public/assets/icons/whatsapp.svg`, `zalo.svg`
 - `scripts/qa-factory-contact.py`, updated `scripts/qa-video-contact.py`
+- Unused declarations only in `server/admin/settings.ts`, `products.ts`, `news.ts`
 - This report and local browser evidence.
 
 Deployment uses `main` on `lap2004/VINAOX` (the existing Vercel `vinaox` project), with the same commit also pushed to the origin organization repository. Production deployment and verification status are reported after the actual release.

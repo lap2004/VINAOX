@@ -3,7 +3,6 @@ import {
   getClientIp,
   readJsonBody,
   sanitizeCommitText,
-  sanitizeSafeUrl,
   sanitizeSlug,
   stripUnsafeKeys,
   validateCsrfAndOrigin,

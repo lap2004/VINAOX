@@ -3,7 +3,6 @@ import { getAuthenticatedUser } from '../lib/auth.js';
 import {
   getClientIp,
   readJsonBody,
-  sanitizeSafeUrl,
   stripUnsafeKeys,
   validateCsrfAndOrigin,
   wrapHandler

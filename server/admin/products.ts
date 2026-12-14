@@ -3,7 +3,6 @@ import {
   getClientIp,
   readJsonBody,
   sanitizeCommitText,
-  sanitizeSafeUrl,
   sanitizeSlug,
   stripUnsafeKeys,
   validateCsrfAndOrigin,
@@ -14,8 +13,6 @@ import { commitFile, deleteRepoFile, hasGitHubToken, listRepoJsonFiles, getRepoF
 import { validateProduct, mergeProduct } from '../../src/shared/schemas/productSchema.js';
 import fs from 'fs';
 import path from 'path';
-
-const ALLOWED_CATEGORIES = ['soft-dried', 'chips', 'nuts-seeds', 'mixed'];
 
 export default wrapHandler(async (req: any, res: any) => {
 
